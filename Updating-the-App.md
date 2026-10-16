@@ -1,0 +1,53 @@
+# 📲 Updating the App
+
+There are **three different things** to update. Do the ones that changed.
+
+| What changed | What to do |
+|---|---|
+| 📱 **The app** (Kotlin, screens) | Upload `update.zip` → **Build APK** → publish the APK (below) |
+| 🧠 **`Code.gs`** (server) | Paste into Apps Script → **New version** |
+| ⚙️ **A workflow** (`.github/workflows/*.yml`) | Edit directly on GitHub |
+
+---
+
+## A. Update the project from a phone (no computer)
+
+1. On the repo's main page: **Add file → Upload files** and upload `update.zip`.
+2. The **Apply Update** workflow unpacks it into the project automatically and then **starts Build APK by itself**.
+3. Wait for **Build APK** to show a green tick (about 5–10 minutes).
+4. Download the new APK from the run's **`app-release`** artifact or the **Releases** page (easiest on a phone).
+
+> [!NOTE]
+> A zip cannot change files in `.github/workflows/`, and it never contains `Code.gs`.
+
+## B. Update `Code.gs`
+
+1. Open the Apps Script project and paste the new `Code.gs` over the old one. **Keep your own `SHEET_ID`** if you set one.
+2. **Deploy → Manage deployments → ✏️ → Version: New version → Deploy.**
+
+> [!WARNING]
+> **Saving is not enough.** Without a new version, the live URL keeps running the old code.
+
+## C. Publish the APK to everyone (in-app update)
+
+1. Download the new APK to your phone from the **Releases** page.
+2. In the app: **👤 menu → Admin Panel → 📲 App → Upload new version (APK)**.
+3. Pick the file, add a short *What's new* note, confirm with **your password**, wait for the progress bar.
+4. Everyone signed in sees **⬆️ Update available** on Home and installs it in two taps.
+
+**Stop offering this update** withdraws it.
+
+### Requirements
+
+- The APK must be signed with **the same key** as the installed app (the four signing secrets — see [[Setup Guide]]). A `…-TEMP-KEY.apk` cannot update a normally-signed app.
+- The build number must be **higher** than the installed one.
+- Phones with a build older than this feature must install once by hand.
+- Each phone needs **Install unknown apps → allow for SAM BOND Attendance** (the app opens that screen the first time).
+- Biggest APK accepted: **40 MB**. Stored in Drive in 512 KB pieces; only signed-in users can download; a newer upload deletes the older file.
+- The phone checks a **SHA-256 fingerprint** before installing.
+
+## Version numbers
+
+Every build is **`1.0.<run number>`** (for example `1.0.56`), named `SAM-BOND-Attendance-v1.0.56.apk`. The version shows on the login screen and in the 👤 menu.
+
+Related: [[Troubleshooting]] · [[Admin Guide]]
