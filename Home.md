@@ -32,7 +32,9 @@ Welcome! This wiki explains **how to use, run and maintain** the SAM BOND attend
 | 🌙 **Night Hold** | Overnight stay report with GPS, district → thana and hotel name |
 | 👥 **Team view** | Unlimited manager levels, approvals for everyone below you |
 | 🔔 **Reminders** | Phone notifications for people who have not marked attendance |
-| 📱 **Free SMS** | Send a notice or message as a text to staff phones through httpSMS (a spare Android phone does the sending) |
+| 📱 **SMS** | Send a notice or message as a text to staff phones through SimGate (a spare Android phone does the sending) |
+| 🎯 **Target vs Collection** | Admin uploads the Target and Sale Collection Excel files; staff see their own numbers, managers their team |
+| 📋 **Surveys** | Admin builds a survey (nine question kinds, picture attachments); everyone answers once; admin sees results and downloads Excel |
 | 📊 **Excel reports** | Attendance and Night Hold summaries with day-by-day details |
 | 📲 **In-app updates** | Admin publishes a new APK; everyone updates in two taps |
 
