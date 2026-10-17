@@ -8,7 +8,10 @@
 - [[Leave]]
 - [[Night Hold]]
 - [[Notices and Reminders]]
+- [[Target vs Collection]]
+- [[Surveys]]
 - [[Profile and Calendar]]
+- [[Side Menu and Night Mode]]
 
 **👥 Managers**
 - [[Manager Guide]]
