@@ -1,5 +1,8 @@
 # 🔔 Notices and Reminders
 
+## 🔔 Notification sound
+Reminders in the notification bar now play the app's own short **ding-ding** chime and vibrate twice. The same chime sounds inside the app when a new notice arrives. It follows your phone's notification volume: on silent or vibrate mode it stays quiet. To change or turn off the sound, open **Phone Settings → Apps → SAM BOND → Notifications → Attendance reminders** (Android 8 and newer).
+
 ## 📢 Notices
 
 Two kinds of notice exist:
