@@ -16,14 +16,14 @@ The picture is shrunk on your phone and stored privately. You, your manager and 
 
 ## Yearly balance
 
-| Type | Days per year |
+| Type | Days per year (standard) |
 |---|---|
 | Casual | 10 |
 | Sick | 14 |
 | Earn | 17 |
 | Paternity | 3 |
 
-Each type shows *left of total · used*. Balances **reset each calendar year** and count **Approved + Pending** requests. The app has no gender field, so every employee has the Paternity balance.
+Each type shows *left of total · used*. The yearly days are **10 · 14 · 17 · 3** unless an admin changed them in *Admin Panel → 🌴 Leave*. Balances **reset each calendar year** and count **Approved + Pending** requests. The app has no gender field, so every employee has the Paternity balance.
 
 ## Status
 

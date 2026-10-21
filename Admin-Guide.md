@@ -2,7 +2,7 @@
 
 An **admin** is any user whose **Role** cell in the **Users** sheet says `admin`. Admins see **Admin Panel** in the 👤 menu on Home. The tab bar scrolls sideways:
 
-**👥 Users · 📢 Notices · 🎉 Holiday · 📝 Entry · 📊 Report · 🎯 Targets · 📱 SMS · 📲 App**
+**👥 Users · 📢 Notices · 🎉 Holiday · 📝 Entry · 📊 Report · 🎯 Targets · 📱 SMS · 🌴 Leave · 📲 App**
 
 > [!NOTE]
 > Admin rights are checked **on the server for every request**. Remove `admin` from the Role cell and it takes effect at once.
@@ -71,6 +71,18 @@ Upload the **Target** Excel file and the **Sale Collection** Excel file so every
 ## 📱 SMS
 
 Set up free text messages (SimGate), see how many of the monthly allowance are left, send a test to yourself, and send any message to everyone, a team or selected people. Needs **your own password**. Full steps on [[SMS Notifications]].
+
+## 🌴 Leave
+Set how many days a year each kind of leave gives: **Casual, Sick, Earn and Paternity**. Start values are 10 · 14 · 17 · 3.
+
+1. Open **Admin Panel → 🌴 Leave**.
+2. Change a number (a whole number from 0 to 365). **↺ Fill in the standard days** puts 10 · 14 · 17 · 3 back.
+3. Press **Save leave days**. The app lists exactly what changes; confirm with **Save**.
+
+> [!NOTE]
+> The new numbers apply to **everyone** straight away: the Leave screen, Home and the check when someone applies. A person who already used more than the new number simply has **0 left**; leave that is already approved or pending is never changed or cancelled.
+
+The numbers are kept in the Script Property `LEAVE_QUOTA`. If that value is ever damaged, the standard days are used.
 
 ## 📲 App
 
