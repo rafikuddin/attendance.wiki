@@ -2,7 +2,7 @@
 
 An **admin** is any user whose **Role** cell in the **Users** sheet says `admin`. Admins see **Admin Panel** in the 👤 menu on Home. The tab bar scrolls sideways:
 
-**👥 Users · 📢 Notices · 🎉 Holiday · 📝 Entry · 📊 Report · 🎯 Targets · 📱 SMS · 🌴 Leave · 📲 App**
+**👥 Users · 📢 Notices · 🎉 Holiday · 📝 Entry · 📊 Report · 🎯 Targets · 📱 SMS · 🌴 Leave · 🧭 Menu · 📲 App**
 
 > [!NOTE]
 > Admin rights are checked **on the server for every request**. Remove `admin` from the Role cell and it takes effect at once.
@@ -83,6 +83,20 @@ Set how many days a year each kind of leave gives: **Casual, Sick, Earn and Pate
 > The new numbers apply to **everyone** straight away: the Leave screen, Home and the check when someone applies. A person who already used more than the new number simply has **0 left**; leave that is already approved or pending is never changed or cancelled.
 
 The numbers are kept in the Script Property `LEAVE_QUOTA`. If that value is ever damaged, the standard days are used.
+
+## 🧭 Menu
+Choose the **order** of the menus, for everyone.
+
+1. Open **Admin Panel → 🧭 Menu**. Three lists are shown: **Side menu: Menu**, **Side menu: Settings** and **Admin Panel tabs**.
+2. Move an entry with **▲** and **▼**.
+3. Press **Save the order** and confirm. **↺ Standard order** puts the original order back (then press Save).
+
+The Admin Panel tab bar re-orders straight away. Phones get the new side-menu order the next time the Home screen loads. *Home* always stays at the top of the side menu.
+
+> [!NOTE]
+> This only changes the **order**. Who may see or use an entry is still decided by [Menu access](Admin-Guide#-users) and the person's role.
+
+In the side menu, **🛠 Admin Panel** opens like a folder: tap it to show or hide its tabs (in your chosen order), and tap a tab to go straight to it. The search box also finds the tabs.
 
 ## 📲 App
 

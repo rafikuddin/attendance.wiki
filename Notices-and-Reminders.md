@@ -17,7 +17,7 @@ Ordinary staff cannot post. Only the manager who wrote a team notice can remove 
 A manager posts a title, a message and how many days it stays (7 by default, up to 90). Team notices are labelled **👥 team notice**.
 
 - A card appears on **Home**.
-- A 🔔 **bell** at the top shows a red number for notices you have not opened.
+- A 🔔 **bell** at the top shows a red number for notices you have not opened. When there are unread notices the bell **swings like a ringing bell** and the number **pops in**; it plays when Home opens and again for every new notice that arrives while the app is open.
 - A **pop-up** appears on Home every time you sign in or open the app fresh. **Got it** closes it; **View all notices** opens the full list.
 - Notices stay for **7 days** by default (up to 90).
 
