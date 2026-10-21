@@ -13,7 +13,7 @@ For **every staff member**. It takes about five minutes.
 
 ## 2. Sign in
 
-- Type the **username** and **password** your admin gave you.
+- Type your **Employee ID** and **password** your admin gave you.
 - Leave **Keep me signed in on this device** ticked on your own phone (you stay signed in for 30 days). **Untick it on a shared phone** — then the sign-in ends after 12 hours.
 
 ## 3. Choose your own password
@@ -25,6 +25,14 @@ Good password:
 - not `12345678`, `1234`, your username, or any easy pattern.
 
 > [!WARNING]
+## No account yet?
+
+On the login page tap **New here? Create account**. A full-screen page opens with three steps. **1 Details:** your full name, your **Employee ID**, your e-mail address and a password (twice), then **Send verification code**. **2 Verify e-mail:** a **6-digit code** is e-mailed to you; type it in. Each digit pops into its box and the sixth is checked by itself: a good code opens the padlock and shows a green check, a wrong one shakes red and lets you type again. You can ask for a new code after 30 seconds, or go back and fix your details. **3 Done.** Your request goes to the admins. **You can sign in only after an admin approves it** (you get an e-mail either way).
+
+## Forgot your password?
+
+On the login page tap **Forgot password?**, type your Employee ID and tap **Send code**. A **6-digit code** is e-mailed to the address saved in your **My Profile**. Type the code into the boxes: each digit pops in and the sixth is checked by itself (a good code opens the padlock with a green check, a wrong one shakes red and lets you try again). Then choose a new password (at least 8 characters). The code works for **10 minutes** and only once; after 5 wrong tries ask for a new one (3 codes per hour at most). No e-mail saved in My Profile? Ask your admin to reset your password.
+
 > **5 wrong passwords pause the account for 15 minutes.** Wait it out, or ask an admin to reset your password.
 
 ## 4. Allow the permissions
@@ -41,7 +49,7 @@ A **bottom bar** is on every screen:
 
 **Home · Attendance · Leave · Team · Calendar · Night Hold**
 
-(*Team* appears only for managers.) Tap **⟳** at the top right to refresh any screen. The **👤 menu** on Home has *My Profile*, *My Reports*, *Change Password*, *Admin Panel* (admins), *Logout* and the app version.
+(*Team* appears only for managers.) To refresh a screen, **pull it down and let go**: a round spinner appears at the top while it reloads (there is no refresh button). The **👤 side menu** on Home (search, all menus, ☀️/🌙 colour switch, log out) has *My Profile*, *My Reports*, *Change Password*, *Admin Panel* (admins), *Logout* and the app version.
 
 ---
 

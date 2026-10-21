@@ -27,12 +27,14 @@ Find your problem in the table. Still stuck? Ask your admin.
 | **Nothing is written to the Sheet** | The script must be bound to the Sheet or `SHEET_ID` set; run `setup` once |
 | **Someone forgot their password** | Admin Panel → Users → **Reset password** (also lifts a lockout) |
 | **Someone lost their phone** | In Apps Script run `revokeOneUser` (edit the username inside first) or `revokeEveryone` |
-| **No ⬆️ Update card on Home** | The published *build number* must be higher than the installed one. Refresh Home (⟳) |
+| **No ⬆️ Update card on Home** | The published *build number* must be higher than the installed one. Pull Home down to refresh it |
 | **Update download fails or says "damaged"** | Check the internet and tap Update again; or upload the APK again from Admin → App |
-| **📱 SMS: "not set up" or nothing arrives** | Run `authorizeSms` once in Apps Script; save the key + number in Admin → 📱 SMS; the spare phone must be on, online, with the httpSMS app. See [[SMS Notifications]] |
+| **📱 SMS: "not set up" or nothing arrives** | Run `authorizeSms` once in Apps Script; save the key + Device ID in Admin → 📱 SMS; the spare phone must be on, online, with the SimGate app. See [[SMS Notifications]] |
 | **✉️ "E-mail is not allowed yet"** | In Apps Script run `authorizeEmail` once and approve. Then deploy a New version if you pasted new code |
 | **✉️ Someone did not get the report** | They need a valid **Email** in My Profile; check their spam folder; Google allows about 100 mails a day |
 | **A menu shows 🔒 "locked for your account"** | An admin locked it: Admin Panel → Users → 🔐 Menu access. Ask them to tick it again; then refresh Home |
+| **🎯 "Cannot use this file" when uploading** | Use the original `.xlsx` (not a photo or PDF). The first rows must hold the column names (Username + Target, or Collection Date + Collection Amount) |
+| **🎯 Someone sees "no target or collection for you"** | Their Username in the Excel files must be the same as their app Username |
 | **Excel file will not open** | Re-download it; try Share and open in another app. Tell the developer which app complained |
 
 ## Building and installing

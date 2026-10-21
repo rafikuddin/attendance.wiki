@@ -30,6 +30,8 @@ An admin can open a **past night** for you (or your team) with **manual entry** 
 
 ## Where to see your night holds
 
+- **Top of the Night Hold screen** — a summary of the **current cycle (26th to 25th)**: how many nights you submitted and the last one. Tap **‹** for the previous cycle and **›** to come back (you cannot go past the current cycle).
+- **Below the form** — the details of each of those nights: date and time, hotel, thana and district. Tap a night to open its location in Maps. Both update as soon as you submit.
 - **Home** — this month's night holds.
 - **Calendar** — 🌙 days; tap a date for the hotel and location. See [[Profile and Calendar]].
 

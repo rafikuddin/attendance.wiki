@@ -2,7 +2,7 @@
 
 An **admin** is any user whose **Role** cell in the **Users** sheet says `admin`. Admins see **Admin Panel** in the 👤 menu on Home. The tab bar scrolls sideways:
 
-**👥 Users · 📢 Notices · 🎉 Holiday · 📝 Entry · 📊 Report · 📱 SMS · 📲 App**
+**👥 Users · 📢 Notices · 🎉 Holiday · 📝 Entry · 📊 Report · 🎯 Targets · 📱 SMS · 📲 App**
 
 > [!NOTE]
 > Admin rights are checked **on the server for every request**. Remove `admin` from the Role cell and it takes effect at once.
@@ -19,11 +19,14 @@ Only someone who can **edit the Sheet** can do this (so an ordinary user can nev
 
 ## 👥 Users
 
-- **Search** by name, username or manager.
-- **Add a user:** username, name, manager, optional admin role. Needs **your own password**.
+- **Search** by name, Employee ID or manager.
+- **Add a user:** Employee ID, name, manager, optional admin role. Needs **your own password**.
 - **Reset a password:** type a temporary one, or leave it blank and the server makes one (shown **once**, with a **Copy** button that clears your clipboard after 1 minute). Needs **your own password**. The person is signed out everywhere and must choose their own password at the next sign-in. A reset also lifts a "too many wrong passwords" pause.
 - Each card shows the **app version** on that person's phone: 🟢 latest · 🟠 *needs update* · ⚪ not seen yet.
-- **🔐 Menu access** — decide **which menus a person may use**. Tick = allowed, untick = **locked**: *Attendance, Leave, Night Hold, Calendar, Team, Notices, My Reports, My Profile, Manual entry*. A locked menu is greyed with a 🔒 on that person's phone and the **server refuses it** too. The card shows *🔒 Locked: …*. **Unlock all** opens everything again. The button **🔐 Menu access for several people** at the top applies one setting to a whole list (it *replaces* their current settings). The change reaches the phone the next time Home loads (open the app or tap ⟳ on Home); the server refuses a locked option at once. A lock never removes the Admin Panel (that comes from the **Role** cell). *Calendar* and *Profile* hold the person's own data, so locking them hides the screen. Stored in Users column **K (Locked)**; you can also type keys such as `leave,reports` there.
+- **📝 Sign-up requests** — people can ask for an account on the login page (their e-mail is verified with a code). In **Users → 📝 Sign-up requests** you see who is waiting: **Approve** (your password + the line manager; the account is created and they are told by e-mail) or **Reject**. The tick box **Let people create accounts on the login page** turns sign-up on or off. Nobody can sign in before you approve.
+- **🔑 Forgot password by e-mail** — people can reset their own password from the login page with a code e-mailed to their **My Profile** address. One-time: run `authorizeEmail` in the Apps Script editor (the same permission as e-mail reports). Anyone without an e-mail in My Profile, or inactive, cannot use it; use **Reset password** on their card instead.
+- **⛔ Active / Inactive** — every user card shows **Active** (green) or **Inactive** (red) and a **Make Inactive / Make Active** button. An inactive person cannot sign in, is signed out on every phone immediately and is left out of the people lists; their data stays. They are also left out of **team counts / total members, SMS and notification recipients, reports, Target vs Collection and survey audiences**; anyone who reported to an inactive manager moves up to the next active manager. You cannot make yourself inactive. Stored in Users column **L (Inactive)**. **Make Inactive asks two questions: the _Last working day_ (a date, within a year of today) and _Remarks_.** Both are saved on the Users tab (columns **LastWorkingDay**, **InactiveRemarks**, **InactiveBy** = who and when; created automatically) and shown on the person's card. An **e-mail is sent automatically to every active line manager above the person (their manager, that manager's manager, …) and to every active admin**: name, Employee ID, last working day, remarks, who did it. People with no e-mail in My Profile, and inactive managers/admins, are skipped (the app tells the admin how many were e-mailed and how many have no e-mail). If the mail service fails or the daily quota is used up, the account is still made inactive. Making someone Active again clears the date/remarks and sends no mail. The account is switched off immediately; the last working day is a record, not a timer. Needs the same mail permission as the other e-mails (`authorizeEmail`).
+- **🔐 Menu access** — decide **which menus a person may use**. Tick = allowed, untick = **locked**: *Attendance, Leave, Night Hold, Calendar, Team, Notices, My Reports, Target vs Collection, My Profile, Manual entry* and, for an **admin**, **🛠 Admin Panel** (a locked admin loses the Admin Panel entry and the server refuses their admin actions; you can **never lock your own** Admin Panel, so one admin can always unlock another). A locked menu is greyed with a 🔒 on that person's phone and the **server refuses it** too. The card shows *🔒 Locked: …*. **Unlock all** opens everything again. The button **🔐 Menu access for several people** at the top applies one setting to a whole list (it *replaces* their current settings). The change reaches the phone the next time Home loads (open the app or tap ⟳ on Home); the server refuses a locked option at once. Admin rights themselves still come from the **Role** cell; the 🛠 Admin Panel tick only switches the panel off for that admin. *Calendar* and *Profile* hold the person's own data, so locking them hides the screen. Stored in Users column **K (Locked)**; you can also type keys such as `leave,reports` there.
 - **📅 Calendar** — that person's pay-period calendar, read-only: attendance with **time and location**, late days, leave, holidays and night holds with hotel and location. Tap *🗺 on map* to open Maps. You see *when and where*, **not** selfies or leave pictures (unless you are above them in the chain).
 - **👤 Profile** — view and change their photo, phones, email, emergency contact, bike and laptop. No password is needed for this.
 
@@ -61,13 +64,19 @@ Open **one past date (or today)** for **attendance** or **night hold**, then cho
 
 Download Excel files, or **✉️ e-mail every person their own report**. Details on [[Reports and Excel]].
 
+## 🎯 Targets
+
+Upload the **Target** Excel file and the **Sale Collection** Excel file so everyone can see their target against what they collected (managers: their team too). Needs **your own password**. Full steps on [[Target vs Collection]].
+
 ## 📱 SMS
 
-Set up free text messages (httpSMS), see how many of the monthly allowance are left, send a test to yourself, and send any message to everyone, a team or selected people. Needs **your own password**. Full steps on [[SMS Notifications]].
+Set up free text messages (SimGate), see how many of the monthly allowance are left, send a test to yourself, and send any message to everyone, a team or selected people. Needs **your own password**. Full steps on [[SMS Notifications]].
 
 ## 📲 App
 
 Publish a new app version for everyone. Details on [[Updating the App]].
+
+**Compulsory updates:** the publish box **Compulsory: people cannot use the app until they install it** is ticked by default. Phones with an older build then show only a full-screen **Update required** page (Download and install / Check again, Back does nothing) until the new build is installed. Use **Make it optional** on the published version's card (needs your password) to release everyone.
 
 ---
 

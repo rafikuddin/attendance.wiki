@@ -33,6 +33,8 @@ Each type shows *left of total · used*. Balances **reset each calendar year** a
 | 🟢 **Approved** | Counts as leave on the calendar; you cannot check in on those days |
 | 🔴 **Rejected** | Does not count |
 
+**Pending applications are always listed first**, then the decided ones. Every decided application shows **✅ Approved by <name> · date and time** (or ❌ Rejected by …), so you can see who decided.
+
 Nobody can approve their own leave. A supervisor can decide leave for **everyone below them** — see [[Manager Guide]].
 
 ## Tips

@@ -51,4 +51,4 @@ Related: [[Attendance]] · [[Troubleshooting]]
 
 ## 📱 Also as an SMS
 
-When posting a notice, admins can tick **Also send as an SMS to everyone's phone**, and managers **Also send as an SMS to my team**. People get a real text on the phone number in their profile, even if the app is closed. Needs the one-time httpSMS setup on [[SMS Notifications]].
+When posting a notice, admins can tick **Also send as an SMS to everyone's phone**, and managers **Also send as an SMS to my team**. People get a real text on the phone number in their profile, even if the app is closed. Needs the one-time SimGate setup on [[SMS Notifications]].

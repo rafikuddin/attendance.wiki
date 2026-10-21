@@ -21,6 +21,7 @@
 - [[Reports and Excel]]
 - [[SMS Notifications]]
 - [[Updating the App]]
+- [[Updating the Wiki]]
 
 **🧰 Setup**
 - [[Setup Guide]]

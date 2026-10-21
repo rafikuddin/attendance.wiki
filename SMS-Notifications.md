@@ -1,17 +1,17 @@
 # 📱 SMS Notifications
 
-Send a **text message (SMS) to people's phone numbers** — a notice, or any message — for **free**, using the open-source [httpSMS](https://github.com/NdoleStudio/httpsms) project. Your own spare **Android phone with a SIM** does the sending.
+Send a **text message (SMS) to people's phone numbers** — a notice, or any message — using [SimGate](https://simgate.app). Your own spare **Android phone with a SIM** does the sending.
 
 > [!NOTE]
-> This is **real SMS** (it reaches the phone even when the app is closed). It uses the SIM's own SMS plan, and the httpSMS **free cloud plan allows 200 messages a month**.
+> This is **real SMS** (it reaches the phone even when the app is closed). It uses the SIM's own SMS plan. The app keeps a **monthly safety limit** (default 200, you can change it) so a mistake cannot send hundreds of texts.
 
 ## How it works
 
 ```
-Admin / manager  →  Apps Script (Code.gs)  →  httpsms.com  →  your spare Android phone  →  SMS to staff
+Admin / manager  →  Apps Script (Code.gs)  →  api.simgate.app  →  your spare Android phone  →  SMS to staff
 ```
 
-- The **API key and the sender number are stored only on the server** (Script Properties). They are never in the app, the Sheet or GitHub, and the app only shows `••••` and the last 4 characters.
+- The **API key and the Device ID are stored only on the server** (Script Properties). They are never in the app, the Sheet or GitHub, and the app only shows `••••` and the last 4 characters.
 - A person's number is the **Official phone** in *My Profile* (or the **Personal phone** if there is no Official one). Bangladesh numbers like `01712345678` are changed to `+8801712345678` automatically.
 - **One text per number**, even if two people share it. The sender never texts themselves.
 - Every send is counted against a **monthly limit** (default 200). A send that would go over the limit is **refused**, not half-sent.
@@ -19,11 +19,11 @@ Admin / manager  →  Apps Script (Code.gs)  →  httpsms.com  →  your spare A
 
 ## One-time setup (admin)
 
-1. **Spare phone:** install the **httpSMS** app on an Android phone with a SIM and keep it switched on with internet. Sign in at [httpsms.com](https://httpsms.com) (Google sign-in).
-2. At httpsms.com open **Settings** and **copy the API key**. Note the phone's number.
+1. **Spare phone:** install the **SimGate** app on an Android phone with a SIM, register the device, and keep it switched on with internet.
+2. In the SimGate app **copy the API key** and the **Device ID**.
 3. Paste the newest `Code.gs` into Apps Script and **Deploy → Manage deployments → ✏️ → New version → Deploy**.
-4. In the Apps Script editor choose the function **`authorizeSms`** and press **Run**. Approve the permission ("connect to an external service"). The log should say *httpSMS reachable… permission is granted*.
-5. In the app: **👤 menu → Admin Panel → 📱 SMS**. Paste the **API key**, the **phone number** of the httpSMS phone and (optional) the monthly limit, type **your own password**, tap **Save SMS settings**.
+4. In the Apps Script editor choose the function **`authorizeSms`** and press **Run**. Approve the permission ("connect to an external service"). The log should say *SimGate reachable… permission is granted*.
+5. In the app: **👤 menu → Admin Panel → 📱 SMS**. Paste the **API key**, the **Device ID** and (optional) the monthly limit, type **your own password**, tap **Save SMS settings**.
 6. Make sure your own **Official phone** is in *My Profile*, then tap **✉️ Send a test text to my phone**.
 
 ## Sending
@@ -40,7 +40,7 @@ The text of a notice SMS is: `SAM BOND notice: <title>` + the message + `- <post
 
 - If SMS is **not set up**, the notice is still posted and the app says the SMS was not sent.
 - A person with **no phone number** is skipped and counted as *no phone*; ask them to fill *My Profile*.
-- The app reads "accepted by httpSMS". Delivery then depends on the spare phone being on, online and having SMS credit.
-- Changing the key or number later: **📱 SMS** tab, enter the new values and your password. Leave the key empty to keep the old one.
+- The app reads "accepted by SimGate". Delivery then depends on the spare phone being on, online and having SMS credit.
+- Changing the key or Device ID later: **📱 SMS** tab, enter the new values and your password. Leave the key empty to keep the old one.
 
 Related: [[Admin Guide]] · [[Notices and Reminders]] · [[Troubleshooting]] · [[Security]]

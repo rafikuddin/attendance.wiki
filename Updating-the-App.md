@@ -33,9 +33,11 @@ There are **three different things** to update. Do the ones that changed.
 1. Download the new APK to your phone from the **Releases** page.
 2. In the app: **👤 menu → Admin Panel → 📲 App → Upload new version (APK)**.
 3. Pick the file, add a short *What's new* note, confirm with **your password**, wait for the progress bar.
-4. Everyone signed in sees **⬆️ Update available** on Home and installs it in two taps.
+4. The box **Compulsory: people cannot use the app until they install it** is ticked by default. Everyone with an older build is then stopped on a full-screen **Update required** page (**Download and install**, **Check again**) and can use nothing else until the new build is installed. Untick it for a normal optional update: people just see **⬆️ Update available** on Home and install it in two taps.
+5. Changed your mind? On the published version's card tap **Make it optional** (or **Make it compulsory**), confirming with your password.
+6. A phone learns about it the next time it opens or refreshes Home. Phones that still run a build from before this feature only see the optional card, so they need to install this version once the normal way.
 
-**Stop offering this update** withdraws it.
+**Stop offering this update** withdraws it (and releases everyone from the Update required page).
 
 ### Requirements
 

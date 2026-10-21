@@ -6,6 +6,11 @@
 2. Tap **📸 Capture Selfie** and take a clear photo of your face.
 3. Wait for the location to lock (see tips below).
 4. Check the date, time, coordinates and address, then tap **Submit**.
+5. A **pop-up** tells you the result: **✅ Attendance submitted** (or **⏰ Late Present**) with the date and time, or **ℹ️ Already submitted** if today's attendance was already recorded. The pop-up closes by itself after **5 seconds** (or tap OK).
+
+Once you have submitted (Present or Late), or the day is marked **Absent**, the camera, **Capture Selfie** and **Submit Attendance** are hidden — only the status card remains. A day an admin opened for you (manual entry) always shows the form.
+
+At the top of this screen you always see **Today's Status** (the same card as on Home): your status, present/absent days of the 26th–25th, your selfie and the location. It updates right after you submit.
 
 A selfie is **required** and so is a **real, live location**. The **date and time are stamped by Google's server**, so changing the phone's clock changes nothing.
 
