@@ -17,14 +17,20 @@ For developers and maintainers.
 ## Request flow
 
 ```
-App ──POST {action, token, …}──▶ doPost router (Code.gs)
-        │                          ├─ authToken: signed token, lockout, mustChange gate
-        │                          ├─ role check (Role column = admin)
-        │                          └─ action handler → Sheet / Drive
+App ──POST {action, token, …}──▶ [Cloudflare Worker, optional: adds ?k=KEY]
+                                     │
+                                     ▼
+                                  doPost router (Code.gs)
+                                     ├─ appKeyOk: the key, when APP_KEY is set
+                                     ├─ authToken: signed token, lockout, mustChange gate
+                                     ├─ role check (Role column = admin)
+                                     ├─ requireElev: password or 15-minute proof for six risky admin actions
+                                     └─ action handler → Sheet / Drive
         ◀──────── JSON {ok, …} ────┘
 ```
 
-- **Auth:** salted PBKDF2 hashes in the Users sheet; the app keeps only a signed token, encrypted with the Android Keystore.
+- **Auth:** salted PBKDF2 hashes (150,000 rounds, unpredictable salt) in the Users sheet; the app keeps only a signed token, encrypted with the Android Keystore.
+- **Elevated admin session:** the six risky admin actions (menu access, active/inactive, notice for everyone, remove a notice, edit a profile, change a photo) need the admin's own password. A correct password returns `elev`, a stateless proof signed with its own label, valid 15 minutes, bound to that admin and their sign-in generation. The app keeps it in memory only (`AdminElev.kt`).
 - **A `mustChange` account** may call only `changePassword` or `logout`.
 - **All rules are enforced on the server**; the app only mirrors them for convenience.
 - **Speed:** screens open instantly from a saved copy of the last response, then refresh.
@@ -40,7 +46,7 @@ App ──POST {action, token, …}──▶ doPost router (Code.gs)
 | Notices · Holidays · Profiles | Admin notices, custom holidays, profile data |
 | ManualEntry | Id, Kind, Date, Scope, Target, Time, CreatedBy, CreatedOn, Active |
 
-Night-hold hours live in the script's **Script Properties** (`NIGHT_OPEN`, `NIGHT_CLOSE`).
+Night-hold hours and other settings live in the script's **Script Properties** (see [[Configuration]]).
 
 ## Project layout
 
@@ -55,7 +61,8 @@ app/
     AndroidManifest.xml
     assets/bd_locations.txt          64 districts → thanas
     java/com/example/attendance/
-      Api.kt                Server URL, session, API helper
+      Api.kt                Server URL (the Cloudflare Worker address), session, API helper
+      AdminElev.kt          Password prompt and 15-minute proof for the six risky admin actions
       Security.kt           Encrypted storage, wipe-on-logout, fake-GPS check
       Cache.kt              Saved-response cache for instant screens
       Admin.kt / AdminActivity.kt   Admin Panel (6 tabs)

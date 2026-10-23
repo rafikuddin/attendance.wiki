@@ -17,7 +17,7 @@ Welcome! This wiki explains **how to use, run and maintain** the SAM BOND attend
 | 🛡 **An admin** | [[Admin Guide]] → [[Reports and Excel]] → [[Updating the App]] |
 | 🧰 **Setting the project up** | [[Setup Guide]] → [[Configuration]] |
 | 🆘 **Something is not working** | [[Troubleshooting]] · [[FAQ]] |
-| 🔒 **Curious about safety** | [[Security]] |
+| 🔒 **Curious about safety** | [[Security]] · [[Cloudflare Front Door]] |
 | 🧩 **A developer** | [[Architecture]] |
 
 ---

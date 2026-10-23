@@ -11,7 +11,7 @@ An **admin** is any user whose **Role** cell in the **Users** sheet says `admin`
 
 Only someone who can **edit the Sheet** can do this (so an ordinary user can never create an admin).
 
-1. Open `Code.gs` in Apps Script, find `function makeAdmin()`, and change `'manager1'` to your username.
+1. Open `Code.gs` in Apps Script, add a Script Property `MAKE_ADMIN_USER` (Project Settings → Script Properties) with your username, then run `makeAdmin`.
 2. Select `makeAdmin` and press **Run** — *or* type `admin` into the **Role** cell yourself.
 3. Open or refresh Home; **Admin Panel** appears in the 👤 menu.
 
@@ -109,7 +109,8 @@ Publish a new app version for everyone. Details on [[Updating the App]].
 ## Admin checklist
 
 - [ ] Run `securityCheck` in Apps Script now and then (flags easy passwords and Manager loops).
-- [ ] Delete sample rows such as `manager1` / `demo` if they still exist.
+- [ ] Delete sample rows such as `manager1` / `demo` if they still exist (new installs no longer create them).
+- [ ] Six actions ask for **your own password** (menu access, active/inactive, notices for everyone, removing a notice, editing someone's profile or photo); after one correct password you are not asked again for 15 minutes.
 - [ ] Turn on **2-Step Verification** on the Google account that owns the Sheet.
 - [ ] Add holidays before they happen.
 - [ ] Lost phone? Run `revokeOneUser` (edit the username inside it first) or `revokeEveryone` in Apps Script.

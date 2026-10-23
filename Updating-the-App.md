@@ -48,6 +48,17 @@ There are **three different things** to update. Do the ones that changed.
 - Biggest APK accepted: **40 MB**. Stored in Drive in 512 KB pieces; only signed-in users can download; a newer upload deletes the older file.
 - The phone checks a **SHA-256 fingerprint** before installing.
 
+## D. A security update (admin password, e-mail alerts, worker)
+
+When an update changes both the app and `Code.gs` for security, the order matters:
+
+1. Upload `update.zip`, wait for **Build APK**, and publish the APK from **Admin Panel → 📲 App**.
+2. Wait until the admins have updated. An admin still on the old app cannot do the six password-guarded actions until they update.
+3. Paste the new `Code.gs` and deploy a **New version**.
+4. In Apps Script run `securityCheck()` (a few times, hashing is slower now), and `revokeEveryone()` if you want everyone to sign in again.
+5. Only when every phone is on the new app: add the Script Property `APP_KEY` (see [[Cloudflare Front Door]]).
+6. Optional: set `RELEASE_CERT_SHA256` so only an APK signed with your key can be published.
+
 ## Version numbers
 
 Every build is **`1.0.<run number>`** (for example `1.0.56`), named `SAM-BOND-Attendance-v1.0.56.apk`. The version shows on the login screen and in the 👤 menu.

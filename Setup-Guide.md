@@ -11,7 +11,7 @@ One-time setup for a new installation. You need a Google account, a GitHub accou
 
 1. Create a new **Google Sheet**.
 2. **Extensions → Apps Script**, paste in `Code.gs`, **Save**.
-3. If the script is **not** opened from inside the Sheet, set `SHEET_ID` at the top of `Code.gs` to the ID in the sheet's URL (the text between `/d/` and `/edit`).
+3. If the script is **not** opened from inside the Sheet, add the Script Property `SHEET_ID` (Project Settings → Script Properties) with the ID in the sheet's URL (the text between `/d/` and `/edit`). (Setting the constant at the top of `Code.gs` also works, but the property keeps the ID out of the code.)
 4. Run the **`setup`** function once and approve the permission prompts. It creates the tabs:
 
 | Tab | Purpose |
@@ -73,7 +73,7 @@ If the build fails, open the run's **Summary** — the *"Build failed – the re
 
 - [ ] Users added and **Manager** column linked
 - [ ] First admin works (Admin Panel visible)
-- [ ] Sample rows (`manager1`, `demo`) deleted
+- [ ] Sample rows (`manager1`, `demo`) deleted if present (new installs create none)
 - [ ] `securityCheck` run once
 - [ ] Holidays added
 - [ ] Night-hold hours set (Admin Panel → 📝 Entry)

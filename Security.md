@@ -6,15 +6,18 @@ How the app protects people and data — and what it cannot protect.
 
 | Area | Protection |
 |---|---|
-| **Passwords** | Stored only as salted **PBKDF2-SHA256** hashes. The app never saves your password |
+| **Passwords** | Stored only as salted **PBKDF2-SHA256** hashes (150000 rounds, unpredictable salt). The app never saves your password |
 | **Sessions** | A signed token (encrypted with the Android Keystore), expires in 30 days, renewed while you use the app, dead the moment you change your password, log out, or an admin revokes it |
 | **Weak passwords** | Too short or easy (`1234`, `12345678`, the username…) or admin-given → accepted once, then the server refuses **everything** except choosing a new password or signing out |
 | **Brute force** | 5 wrong passwords pause the account 15 minutes, counted under a lock so parallel guesses can't slip through |
 | **Photos & locations** | Selfie required, JPEG only, size-limited; coordinates must be real and inside the allowed area; fake-GPS flag rejected |
 | **Who sees what** | Selfies and leave pictures: only the person and supervisors above. Team views: only down your own chain |
+| **Risky admin actions** | Menu access, active/inactive, notices for everyone, removing a notice and editing someone's profile or photo need the admin's **own password**; one correct password gives a 15-minute proof that is tied to that admin and sign-in |
+| **E-mail alerts** | A reset code only works for the address it was mailed to; changing an account's e-mail mails the old address (an admin's change also signs the person out); repeated wrong passwords mail the owner and admins once per pause; at most 20 reset codes an hour for the whole app |
+| **Front door (optional)** | A Cloudflare Worker adds a secret key and limits requests per address; with `APP_KEY` set the script refuses anything without the key. See [[Cloudflare Front Door]] |
 | **Admin actions** | Checked on the server every request. Adding a user, resetting a password, manual entry and publishing an update need the admin's **own password** again |
 | **Formula injection** | Text typed on a phone (address, hotel, reason) is always stored as text |
-| **App updates** | Published only by an admin; phones verify a SHA-256 fingerprint; Android installs only if the signing key matches |
+| **App updates** | Published only by an admin; phones verify a SHA-256 fingerprint; Android installs only if the signing key matches. With `RELEASE_CERT_SHA256` set, the script also refuses an APK signed with another key |
 | **Phone storage** | Backups disabled; saved data encrypted and wiped at logout; temporary passwords copied by admins are wiped from the clipboard after 1 minute |
 | **Manual entry** | Only a date opened *for you*, once, not in the future; selfie/GPS checks still apply |
 
@@ -35,7 +38,8 @@ Run these from the Apps Script editor (**Run**, then **View → Logs**):
 - [ ] Share the Sheet only with people who must edit it — **whoever can edit it can read every profile and change any account.**
 - [ ] Keep the GitHub repo **private**, or limit write access — anyone who can push can change the app.
 - [ ] Never store the signing key or passwords in the repo, README or wiki.
-- [ ] Delete sample users (`manager1`, `demo`).
+- [ ] Delete sample users (`manager1`, `demo`) if an old install still has them.
+- [ ] Optional Script Properties: `SHEET_ID`, `APP_KEY` (with the Cloudflare Worker), `RELEASE_CERT_SHA256` (only an APK signed with your key can be published).
 - [ ] Delete `app/debug.keystore` from the repo if it is still there.
 
 ## Known limits

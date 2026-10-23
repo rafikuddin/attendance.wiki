@@ -73,7 +73,29 @@ Most settings are constants at the top of **`Code.gs`**. Some are changed from t
 
 | Setting | Where |
 |---|---|
-| Script URL | `Api.kt` → `Config.SCRIPT_URL` |
-| Sheet ID | `Code.gs` → `SHEET_ID` |
+| Script URL | `Api.kt` → `Config.SCRIPT_URL` (the Cloudflare Worker address, or the Apps Script `/exec` address if you do not use the worker, see [[Cloudflare Front Door]]) |
+| Sheet ID | Script Property `SHEET_ID` (preferred), or `Code.gs` → `SHEET_ID` |
+
+## Script Properties (Apps Script → Project Settings)
+
+Never put these values in the app, GitHub, the README or this wiki.
+
+| Property | Purpose |
+|---|---|
+| `SHEET_ID` | The Sheet's ID, kept out of the code. After setting it, blank the constant at the top of `Code.gs` |
+| `MAKE_ADMIN_USER` | The Employee ID that `makeAdmin()` turns into an admin. Needed once |
+| `APP_KEY` | The secret key shared with the Cloudflare Worker. When set, the script refuses any request without it. Set it **last** |
+| `RELEASE_CERT_SHA256` | The SHA-256 fingerprint of your release signing certificate. When set, publishing an APK signed with another key is refused. The Executions log shows the fingerprint of the first APK you publish |
+| `TOKEN_SECRET` | Created by the script itself. Never change it by hand |
+| `NIGHT_OPEN`, `NIGHT_CLOSE`, `LEAVE_QUOTA`, `MENU_LAYOUT`, `APP_UPDATE` | Written by the Admin Panel. Do not edit by hand |
+
+## Security constants (`Code.gs`)
+
+| Setting | Constant | Default |
+|---|---|---|
+| Password hashing rounds | `PBKDF2_ITERATIONS` | 150,000 |
+| Admin password proof lifetime | `ELEV_MINUTES` | 15 minutes |
+| Reset codes for the whole app per hour | `RESET_MAX_REQUESTS_ALL_PER_HOUR` | 20 |
+| Lock-out e-mails per hour | `LOCKOUT_MAILS_PER_HOUR` | 10 |
 
 Related: [[Setup Guide]] · [[Admin Guide]]

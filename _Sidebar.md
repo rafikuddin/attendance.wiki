@@ -22,6 +22,7 @@
 - [[SMS Notifications]]
 - [[Updating the App]]
 - [[Updating the Wiki]]
+- [[Cloudflare Front Door]]
 
 **🧰 Setup**
 - [[Setup Guide]]
