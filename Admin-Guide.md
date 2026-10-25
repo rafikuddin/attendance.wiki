@@ -85,16 +85,20 @@ Set how many days a year each kind of leave gives: **Casual, Sick, Earn and Pate
 The numbers are kept in the Script Property `LEAVE_QUOTA`. If that value is ever damaged, the standard days are used.
 
 ## 🧭 Menu
-Choose the **order** of the menus, for everyone.
+Arrange the **Home screen** and the **menus**, for everyone: move, hide and add.
 
-1. Open **Admin Panel → 🧭 Menu**. Three lists are shown: **Side menu: Menu**, **Side menu: Settings** and **Admin Panel tabs**.
-2. Move an entry with **▲** and **▼**.
-3. Press **Save the order** and confirm. **↺ Standard order** puts the original order back (then press Save).
+1. Open **Admin Panel → 🧭 Menu**. You see four lists: **Home screen: sections**, **Side menu: Menu**, **Side menu: Settings** and **Admin Panel tabs**, and a box **Your own menus**.
+2. **Move** an entry with **▲** and **▼**.
+3. **Hide / show** with **👁 / 🚫** (not on the Admin Panel tabs). A hidden entry shows "(hidden)" here and disappears from the phones. The Admin Panel entry, *Change Password* and *Update app* can never be hidden.
+4. **Add a new menu** with **➕ Add a new menu**: an icon, a name (up to 30 letters), what it does — **open a web link** (must start with `https://`) or **show a text** (up to 1000 characters) — and where it shows: the **side menu**, a **tile on the Home screen** ("More"), or **both**. Up to 12. **✏️** edits one, **🗑** deletes one.
+5. Press **Save** and confirm. **↺ Standard order** puts the original order back and shows everything again (your own menus are kept; press Save to apply).
 
-The Admin Panel tab bar re-orders straight away. Phones get the new side-menu order the next time the Home screen loads. *Home* always stays at the top of the side menu.
+Adding, changing or deleting your own menus asks for **your admin password**, because a menu can open a link for everyone. Moving and hiding do not.
+
+The Admin Panel tab bar re-orders straight away. Phones get the new Home screen and side menu the next time the Home screen loads. *Home* always stays at the top of the side menu, and the "new app version" card always stays at the top of Home.
 
 > [!NOTE]
-> This only changes the **order**. Who may see or use an entry is still decided by [Menu access](Admin-Guide#-users) and the person's role.
+> Hiding only removes the shortcut. Who may use a feature is still decided by [Menu access](Admin-Guide#-users) and the person's role, and the server enforces that.
 
 In the side menu, **🛠 Admin Panel** opens like a folder: tap it to show or hide its tabs (in your chosen order), and tap a tab to go straight to it. The search box also finds the tabs.
 

@@ -14,6 +14,7 @@ Open it from the **round photo at the top-left of Home**, or **👤 menu → My 
 | **Bike number** | Optional |
 | **Base Name** | Pick from a searchable list; the **Base Code** fills in by itself. The list is the **Bases** tab of the Sheet (BaseCode, BaseName): edit it to add, rename or remove bases. |
 | **T-shirt size** | S, M, L, XL, XXL or 2XL |
+| **Designation** | Sales Officer, Territory Sales Officer, Zonal Manager, Area Manager, Regional Sales Manager, Divisional Sales Manager, Sales Manager, Sales Admin or Sales Operation. **Only an admin can set it** (Admin Panel → Users → Profile); you see yours read-only. It appears as *Desig* in the night hold report. |
 | **Laptop model** | **Managers only** |
 
 Every field is optional. **Only you** (or an admin) can change your profile. Your profile photo is visible to you, the supervisors above you and admins.

@@ -45,7 +45,8 @@ On **Admin Panel → 📊 Report**, below the download card, **✉️ E-mail rep
 | Period | The date range |
 | Present | Days attendance was marked (includes late) |
 | Late | Late days — *part of* Present |
-| Leave | Approved leave days |
+| Leave | Approved leave days (all types together) |
+| Casual Leave · Sick Leave · Earn Leave · Paternity Leave | How many of those leave days were of each type. The four add up to *Leave* |
 | Absent | Working days with nothing marked |
 | Day Off | Fridays and holidays |
 | Pending | Today, before 6 PM |
@@ -71,11 +72,22 @@ Days that have not happened yet are **not counted**.
 
 ## 🌙 Night hold report
 
-### Sheet 1 — *Summary*
+### Sheet 1 — *Night Hold Report* (the Samuda layout)
 
-User ID · User Name · Period · **Night Holds** · **Manual** (part of Night Holds) · Days in Period.
+Three title lines (company name, **DSM/ZM & RSM/ASM Night Hold Report**, and the period as *from & to*, e.g. *26/8/2026 & 25/9/2026*), then a table with boxed, centred cells:
 
-### Sheet 2 — *Night Holds*
+| E ID | Name | Desig | **N/H Location and Qty** (red) | Total | Deduction |
+|---|---|---|---|---|---|
+
+* Every person has **three rows**: *Date*, *Night Hold Location*, *Night Hold Qty*, with **one column per night** (at least 8 columns, more if someone has more nights). Qty is 1 per night.
+* E ID, Name, Desig, Total and Deduction are merged across the person's three rows.
+* **Total** = number of nights. **Deduction** = Total × **750** (4 nights → 3000, 3 → 2250). People with no nights still get their block with 0 and 0.
+* **Location** = the thana of the night hold (district if there is no thana; the written location for a manual entry).
+* **Desig** is the person's **Designation** from their profile (an admin picks it in *Admin Panel → Users → Profile*; stored in the *Profiles* tab, column N). Blank if none is set.
+* Settings (Script Properties, all optional): `NIGHT_DEDUCTION` (amount per night, default 750), `COMPANY_NAME`, `NIGHT_REPORT_TITLE`.
+* The sheet prints landscape, one page wide.
+
+### Sheet 2 — *Night Holds* (all records)
 
 Every record: night date · weekday · time · district · thana · hotel · location · latitude/longitude · **Entry** (*Normal* or *Manual*). Sorted by date, then username.
 

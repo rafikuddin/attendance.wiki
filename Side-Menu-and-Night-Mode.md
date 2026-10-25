@@ -7,7 +7,7 @@ Tap the **👤** button at the top right of Home. A panel slides in from the rig
 - **Menu** – Home, Attendance, Leave, Night Hold, Calendar, Team (managers only), Notices (with the unread count), My Reports, Target vs Collection. A **🔒** means an admin has locked that menu for you.
 - **Settings** – My Profile, Change Password, Attendance reminders (On/Off), *Manual entry* and *Update app* when they are available, and **Admin Panel** for admins. Admin Panel has a **sub-menu**: tap it (▾ / ▸) to show or hide its tabs, and tap a tab to open it directly. The search box finds the tabs too. In the slim icon strip, tapping 🛠 opens the Admin Panel.
 
-An admin can change the **order** of the menus and of the Admin Panel tabs in *Admin Panel → 🧭 Menu* (see the [Admin Guide](Admin-Guide)).
+An admin can change the **order** of the menus, **hide** entries, **add their own menus** and rearrange the **Home screen** sections in *Admin Panel → 🧭 Menu* (see the [Admin Guide](Admin-Guide)).
 - **☀️ Light / 🌙 Dark** – the colour switch (below).
 - **Your name** at the bottom with a red **⎋** button to **log out** (it asks to confirm).
 - The round **›** button folds the panel into a slim strip of icons. Tap **‹** (or the 🔍) to open it again. The app remembers your choice.
