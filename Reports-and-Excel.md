@@ -15,7 +15,7 @@ The server decides whose data you may have; nobody can get a report for someone 
 The Report screen builds a real **`.xlsx`** file. Choose:
 
 1. *(managers only)* **Whose report:** 👤 *Only me* or 👥 *My team*.
-2. **Report:** 📍 *Attendance* or 🌙 *Night hold*.
+2. **Report:** tap 📍 *Attendance*, 🌙 *Night hold*, or **both** (a ✔ shows what is selected; at least one stays on). With both selected you get two files, one after the other, each with its own Save / Share.
 3. **Period:** *This pay period* · *Last pay period* · *Choose dates* (up to **one year**).
 4. Tap build, then **💾 Save** to your phone or **📤 Share**.
 

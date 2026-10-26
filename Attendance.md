@@ -45,3 +45,9 @@ The app keeps listening until it has a good position and shows the seconds while
 Ask an admin to open **manual entry** for that date — see [[Admin Guide]]. You will then see **📝 Manual entry** in your 👤 menu and can fill that day (selfie and GPS are still required, once per date). Those records are marked **[Manual]**.
 
 Related: [[Leave]] · [[Night Hold]] · [[Troubleshooting]]
+
+## 📝 Late reason
+If your attendance is marked **⏰ Late Present**, a pop-up asks **why you were late** straight after you submit. **You must write the reason** (3–200 characters): the pop-up cannot be closed without it, and it comes back until you do. After that a line **📝 Add late reason** appears under *Today's status* (Home and the Attendance screen). Tap it, write why you were late (3–200 characters) and press OK. You can change the text the same day. Your line manager sees it on your card in **Team**, and managers and admins see it on that day in your **Calendar**. It is kept on the *LateReasons* tab of the Google Sheet.
+
+## 👁 Live check (before the selfie)
+The **📸 Capture Selfie** button is hidden at first. Look at the front camera: the screen asks you to do **two quick things** — *blink*, *slowly turn your head to one side*, or *smile* (random each time). Keep one face in view and do them within 15 seconds each, otherwise it starts again. When it says **✅ Live check passed** the button appears; tap it within 30 seconds, while your face is still in view. **Retake** starts a new live check. Tips: good light, hold the phone at face height, no mask or sunglasses, nobody else in the picture. If your phone cannot run the check the app says so and you can take the selfie as usual.

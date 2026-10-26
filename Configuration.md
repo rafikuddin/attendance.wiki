@@ -99,3 +99,6 @@ Never put these values in the app, GitHub, the README or this wiki.
 | Lock-out e-mails per hour | `LOCKOUT_MAILS_PER_HOUR` | 10 |
 
 Related: [[Setup Guide]] · [[Admin Guide]]
+
+## Leave picture check
+Script Property **`LEAVE_ATTACHMENT_CHECK`**: set to `off` to stop the phones from checking that the leave-application picture is really a leave application (the Apply button then shows as soon as a picture is attached). Leave it empty (or delete it) for the normal check. Phones pick the change up the next time the Leave screen loads.

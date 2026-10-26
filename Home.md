@@ -12,7 +12,7 @@ Welcome! This wiki explains **how to use, run and maintain** the SAM BOND attend
 
 | I am… | Start here |
 |---|---|
-| 👤 **A staff member** | [[Getting Started]] → [[Attendance]] → [[Leave]] → [[Night Hold]] |
+| 👤 **A staff member** | [[Getting Started]] → [[Attendance]] → [[Leave]] → [[Night Hold]] → [[Orders]] |
 | 👥 **A manager** | [[Manager Guide]] |
 | 🛡 **An admin** | [[Admin Guide]] → [[Reports and Excel]] → [[Updating the App]] |
 | 🧰 **Setting the project up** | [[Setup Guide]] → [[Configuration]] |
@@ -34,6 +34,8 @@ Welcome! This wiki explains **how to use, run and maintain** the SAM BOND attend
 | 🔔 **Reminders** | Phone notifications for people who have not marked attendance |
 | 📱 **SMS** | Send a notice or message as a text to staff phones through SimGate (a spare Android phone does the sending) |
 | 🎯 **Target vs Collection** | Admin uploads the Target and Sale Collection Excel files; staff see their own numbers, managers their team |
+| 🛒 **Orders** | Order for your own customers with trade-offer free items: manager → admin → accounts → delivery, invoice and challan PDFs, returns |
+| ⬇️ **Downloads** | PDF files (price lists, policies, forms) uploaded by the admin; everyone can view and save them |
 | 📋 **Surveys** | Admin builds a survey (nine question kinds, picture attachments); everyone answers once; admin sees results and downloads Excel |
 | 📊 **Excel reports** | Attendance and Night Hold summaries with day-by-day details |
 | 📲 **In-app updates** | Admin publishes a new APK; everyone updates in two taps |

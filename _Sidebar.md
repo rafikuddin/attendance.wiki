@@ -10,6 +10,8 @@
 - [[Notices and Reminders]]
 - [[Target vs Collection]]
 - [[Surveys]]
+- [[Orders]]
+- [[Downloads]]
 - [[Profile and Calendar]]
 - [[Side Menu and Night Mode]]
 

@@ -7,6 +7,8 @@
 3. Pick the **from** and **to** dates. Days are counted for you.
 4. Write a **reason** (at least 3 characters).
 5. Attach a **picture of your signed leave application**: 📷 *Take photo* or 🖼 *Choose picture*.
+   - The app then **checks the picture** (*🔍 Checking that this is a leave application…*). **Only a leave application is accepted**; any other picture is refused. The **Apply for Leave** button appears only after the picture passes (*✅ Leave application checked*).
+   - Tips for a clean pass: photograph the **whole page**, flat, in **good light** and in focus, with the text readable; write or type in **English** (the check cannot read Bangla yet). Handwriting is fine if it is neat and dark.
 6. Tap **Submit**.
 
 > [!IMPORTANT]

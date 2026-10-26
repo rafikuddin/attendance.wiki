@@ -10,6 +10,7 @@ Find your problem in the table. Still stuck? Ask your admin.
 | **"Not allowed."** | The script has `APP_KEY` set but the request did not come through the worker. Check the app calls the worker address, that the worker's `APP_KEY` secret equals the Script Property exactly, or delete the Script Property. See [[Cloudflare Front Door]] |
 | **"Many people are asking for codes right now"** | The app-wide limit of 20 reset codes an hour was reached. Try again later, or ask an admin to reset the password |
 | **"Getting your location…" takes long** | Switch Location ON (High accuracy), go near a window or outside. After 45 seconds tap **Retry**. See [[Attendance]] |
+| **Capture Selfie button does not appear** | Do what the camera picture asks (blink / turn your head / smile) with only your face in view, in good light; take off sunglasses or a mask. After 15 seconds it restarts by itself. |
 | **"Location (GPS) is switched off"** | Turn Location on from the quick settings, then tap Retry |
 | **"A fake / mock location was detected"** | Turn off any fake-GPS app, then retry |
 | **"Too many wrong passwords"** | Wait the 15 minutes shown, or ask an admin to reset your password |

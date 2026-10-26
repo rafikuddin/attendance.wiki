@@ -13,7 +13,7 @@ How the app protects people and data — and what it cannot protect.
 | **Photos & locations** | Selfie required, JPEG only, size-limited; coordinates must be real and inside the allowed area; fake-GPS flag rejected |
 | **Who sees what** | Selfies and leave pictures: only the person and supervisors above. Team views: only down your own chain |
 | **Risky admin actions** | Menu access, active/inactive, notices for everyone, removing a notice and editing someone's profile or photo need the admin's **own password**; one correct password gives a 15-minute proof that is tied to that admin and sign-in |
-| **E-mail alerts** | A reset code only works for the address it was mailed to; changing an account's e-mail mails the old address (an admin's change also signs the person out); repeated wrong passwords mail the owner and admins once per pause; at most 20 reset codes an hour for the whole app |
+| **E-mail alerts** | A reset code only works for the address it was mailed to; changing an account's e-mail mails the old address (an admin's change also signs the person out); repeated wrong passwords mail the owner and admins once per pause (naming the account, its base, the line manager and the place the guesses came from — see below); at most 20 reset codes an hour for the whole app |
 | **Front door (optional)** | A Cloudflare Worker adds a secret key and limits requests per address; with `APP_KEY` set the script refuses anything without the key. See [[Cloudflare Front Door]] |
 | **Admin actions** | Checked on the server every request. Adding a user, resetting a password, manual entry and publishing an update need the admin's **own password** again |
 | **Formula injection** | Text typed on a phone (address, hotel, reason) is always stored as text |
@@ -55,3 +55,6 @@ Run these from the Apps Script editor (**Run**, then **View → Logs**):
 - **Reminders** are checked by the phone about every 30 minutes — not push.
 
 Related: [[Admin Guide]] · [[Setup Guide]]
+
+## 🚨 The "repeated wrong passwords" e-mail
+When an account is paused after 5 wrong passwords, the account owner gets one e-mail (admins are hidden-copied) with: the **name and Employee ID**, the **Base**, the **line manager**, and **where the guesses came from** (the phone's last known location, its address and a Google Maps link). The sign-in screen sends that location with every sign-in and asks for location permission once; the server keeps the last wrong guess's place in a short-lived cache (about 20 minutes) for this e-mail only, never on a sheet, and forgets it after a correct password. If there is no location (permission off, or the request did not come from the app) the e-mail says *not known*. The location is the phone's own report, so treat it as a clue, not proof.

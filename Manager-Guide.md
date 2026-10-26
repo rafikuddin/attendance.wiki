@@ -60,3 +60,6 @@ An admin can give a line manager the right **Can see Profile & Calendar of own t
 - it gives no other admin power, and nobody outside your team can be opened (the server checks every request).
 
 Not there? Ask your admin to tick the right for you.
+
+## 📝 Late reasons
+On the **Team** screen, a person who is *Late* shows **📝 Late reason: …** (or *No late reason yet*). In their **Calendar** (Team members) the late day also shows the reason.
