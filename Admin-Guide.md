@@ -32,6 +32,9 @@ Only someone who can **edit the Sheet** can do this (so an ordinary user can nev
 - **📅 Calendar** — that person's pay-period calendar, read-only: attendance with **time and location**, late days, leave, holidays and night holds with hotel and location. Tap *🗺 on map* to open Maps. You see *when and where*, **not** selfies or leave pictures (unless you are above them in the chain).
 - **👤 Profile** — view and change their photo, phones, email, emergency contact, bike and laptop. No password is needed for this.
 
+### 🙂 Reset face
+A user card shows *Face reference saved (n of 3 selfies)* once the face check has seen them. **Reset face** (needs your own password) deletes that reference; the next selfies build a new one. Use it when the first selfie was not the real person, or after a big change of look. Old attendance is not changed.
+
 ## 📢 Notices
 
 Post a **title + message** to everyone. (Managers can also post a notice for their **own team** from the Notices screen; admins do not see those unless they are in that team.) Shown for **7 days** by default (up to **90**). Remove a notice at any time. Tick **📱 Also send as an SMS** to text it to everyone's phone too — see [[SMS Notifications]].
@@ -42,9 +45,11 @@ Pick a **date** and a **name**. That day behaves like Friday for everyone: nobod
 
 ## 📝 Entry
 
-Two tools in one tab.
+Three tools in one tab: night hold hours, the live check switch, and manual entry for a chosen date.
 
-### Night hold hours
+### 👁 Live check before the selfie
+A card on this tab shows whether the live check is **ON** or **OFF** and has one button to flip it. It asks for your own password. Phones pick the change up the next time someone opens Attendance. (The same setting is the Script Property `LIVE_CHECK`: `off` = off, anything else = on.)
+
 Choose **when people may submit** a night hold — for example *9 PM → 6 AM* or *8 PM → 5 AM*. If the closing hour is earlier than the opening hour, the window runs through midnight. The server enforces it, and **every phone updates its Night Hold screen text automatically**.
 
 ### Manual entry for a chosen date

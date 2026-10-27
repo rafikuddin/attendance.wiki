@@ -100,5 +100,10 @@ Never put these values in the app, GitHub, the README or this wiki.
 
 Related: [[Setup Guide]] · [[Admin Guide]]
 
+## Live check
+Script Property **`LIVE_CHECK`**: `off` switches the blink / turn / smile check off for everybody. Leave it empty or `on` for the normal check. Admins normally use the button in Admin Panel → Entry instead of editing the property.
+
+Script Property **`FACE_THRESHOLD`**: a number from 20 to 90 (percent). A selfie that scores lower than this against the person's reference is flagged *Mismatch*. The default is 50. Higher = stricter (more flags on honest people), lower = looser. Read the scores in the Attendance sheet's **Face** column for a few weeks, then set it. The face check itself only works when the model file `face_model.tflite` is in the app.
+
 ## Leave picture check
 Script Property **`LEAVE_ATTACHMENT_CHECK`**: set to `off` to stop the phones from checking that the leave-application picture is really a leave application (the Apply button then shows as soon as a picture is attached). Leave it empty (or delete it) for the normal check. Phones pick the change up the next time the Leave screen loads.
