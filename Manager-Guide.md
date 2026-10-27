@@ -10,7 +10,7 @@ Open **Team** (bottom bar — managers only).
 - Their **selfie and location** for today.
 - A **live roll-up** for any report who manages a team of their own.
 - **Drill down:** tap a manager to see their team, all the way down to individual employees.
-- **Team Today numbers** (Present, Late, On Leave, Off, Absent, Pending, and the *members* total) count **everybody below you at every level, line managers included**. **Tap a number** to see the names behind it, with their Employee ID, their line manager and the time (or leave type).
+- **Team Today numbers** (Present, Late, On Leave, Off, Absent, Pending, and the *members* total) count **everybody below you at every level, line managers included**. **Tap a number** to see the names behind it, in a full-height list with a **search box** (name or ID). Each row shows the person's initials, name, Employee ID, line manager and the time (or leave type). **Tap a person to open their calendar** (admins get the full view; a line manager needs the *Team members* right from an admin).
 
 ## Approving leave
 
