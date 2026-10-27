@@ -33,7 +33,7 @@ Run these from the Apps Script editor (**Run**, then **View → Logs**):
 | `revokeEveryone` | Signs everyone out; weak-password accounts are flagged at next sign-in |
 
 ## 🙂 Face prints (biometric data)
-A face print is personal data. It is made on the phone; the photo is not used for it elsewhere and only the numbers are saved in the **FaceRefs** sheet (not the picture). Tell your staff what is checked (the app tells each person once), keep the sheet limited to admins, and use **Reset face** when someone leaves. The check only **flags**; it never locks anyone out, and it is a phone-side check, so it is not proof against a modified app.
+A face print is personal data. It is made on the phone; the photo is not used for it elsewhere and only the numbers are saved in the **FaceRefs** sheet (not the picture). The app does not announce the check, so tell your staff what is checked yourself, and keep the sheet limited to admins, and use **Reset face** when someone leaves. The check only **flags**; it never locks anyone out, and it is a phone-side check, so it is not proof against a modified app.
 
 ## Your checklist
 
