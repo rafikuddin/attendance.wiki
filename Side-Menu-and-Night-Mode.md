@@ -19,6 +19,17 @@ The app uses two colours: **Clay Brown** `#6B352A` (headers, buttons, text) and 
 
 Choose **☀️ Light** or **🌙 Dark** in the side menu. The **whole app** changes at once (every screen, the dialogs, the bottom bar and the Admin Panel). The choice is kept on **your phone** only, so every person can pick their own. The default is Light.
 
+## 🎨 Accent colour and motion
+Under the Light / Dark switch in the side menu, tap one of the colour dots (**Clay**, **Forest**, **Ocean**, **Violet**, **Rose**, **Slate**) and the **whole app** takes that colour: headers, buttons, tiles, cards and the bottom bar, in both Light and Dark. Clay is the original brown and butter. Red, green and amber keep their meaning. The choice is kept on **your phone** only. (With the side menu folded to icons, tap 🎨 to step to the next colour.)
+
+Small motions make the app feel alive, on every screen:
+- **Cards pop in** with a little bounce when a screen opens.
+- **Buttons and tiles squeeze** a little when you press them and spring back.
+- **Big numbers count up** from 0 (for example the Team Today tiles).
+- **Cards have a soft shadow** in the accent colour.
+
+On **Team**, a bold accent **Team members** card shows everybody below you; tap it to see the full list.
+
 ## For admins
 Nothing to set up on the server. Update the app (see [[Updating the App]]) and the new menu and colours appear.
 

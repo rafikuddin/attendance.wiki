@@ -81,7 +81,7 @@ Three title lines (company name, **DSM/ZM & RSM/ASM Night Hold Report**, and the
 
 * Every person has **three rows**: *Date*, *Night Hold Location*, *Night Hold Qty*, with **one column per night** (at least 8 columns, more if someone has more nights). Qty is 1 per night.
 * E ID, Name, Desig and Total are merged across the person's three rows.
-* **Total** = number of nights. There is no deduction column. People with no nights still get their block with a Total of 0.
+* **Total** = number of nights. There is no deduction column. People with no night hold in the period are left out of this sheet.
 * **Location** = the thana of the night hold (district if there is no thana; the written location for a manual entry).
 * **Desig** is the person's **Designation** from their profile (an admin picks it in *Admin Panel → Users → Profile*; stored in the *Profiles* tab, column N). Blank if none is set.
 * Settings (Script Properties, all optional): `COMPANY_NAME`, `NIGHT_REPORT_TITLE`.
