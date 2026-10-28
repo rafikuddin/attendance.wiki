@@ -52,6 +52,12 @@ From **9:10 AM** you get *👥 N team members not marked yet* with the names, so
 Related: [[Leave]] · [[Admin Guide]]
 
 
+## 🌙 Night hold summary
+Under the Team Today numbers, a **🌙 NIGHT HOLD** block shows the **latest night** (tonight once the night hold hours have opened, otherwise last night). Tap the date chip to look at any earlier night.
+- **Total night holds** (for example *37 of 130*) counts everybody below you. Tap it to see **every person with their name, hotel, thana / district, date and time**; tap a row to open the place on the map. A search box finds a name, ID or place.
+- Four chips under the heading switch the view: **Night** (one night, with the date chip), **Previous**, **Current** and **Next** pay cycle (26th to 25th, for example *26 Oct – 25 Nov*). For a cycle the total reads *night holds · by N people* and each team shows *night holds by people of team size*. The lists run newest night first, with the date on every row. *Next* stays empty until those nights come.
+- Below it, **team by team**: one row per direct report who has a team (that person and everybody under them), plus *Direct reports* for people with nobody below them. Each shows *submitted of total*; tap a row to see only that team's night holds.
+
 ## 🪪 Team members: profile and calendar of your people
 
 An admin can give a line manager the right **Can see Profile & Calendar of own team** (Admin Panel → Users → the manager → 🔐 Menu access → *Extra rights*). With it you get **🪪 Team members** in the 👤 menu:
