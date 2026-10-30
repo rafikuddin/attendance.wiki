@@ -33,6 +33,6 @@ The **Calendar** shows the pay period (**26th → 25th**) at a glance, with a di
 | Absent | Nothing marked by 6:00 PM |
 | 🌙 Night hold | A night hold was submitted |
 
-Tap any date for details, including that day's night-hold status.
+A **key** under the calendar names every colour, so you never have to guess. Tap any date for details, including that day's night-hold status.
 
 Related: [[Attendance]] · [[Leave]] · [[Night Hold]]

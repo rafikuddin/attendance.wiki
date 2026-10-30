@@ -21,7 +21,7 @@ Take an order for one of your customers, follow it until it is delivered, and se
 - You can **🚫 Cancel** an order until the admin has approved it.
 - Open an order to see the lines, free items, received and due amounts and the **history** of every step.
 
-## 🧾 Invoice and 🚚 Challan
+## 📄 Invoice and 🚚 Challan
 From *Pending Accounts* onwards every order has an invoice (prices, total, received, due) and a challan (quantities and a signature row, no prices). Tap the button: the PDF opens on your phone; save or share it from your PDF viewer.
 
 ## ↩ Returns

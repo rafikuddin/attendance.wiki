@@ -58,9 +58,9 @@ Under the Team Today numbers, a **🌙 NIGHT HOLD** block shows the **latest nig
 - Four chips under the heading switch the view: **Night** (one night, with the date chip), **Previous**, **Current** and **Next** pay cycle (26th to 25th, for example *26 Oct – 25 Nov*). For a cycle the total reads *night holds · by N people* and each team shows *night holds by people of team size*. The lists run newest night first, with the date on every row. *Next* stays empty until those nights come.
 - Below it, **team by team**: one row per direct report who has a team (that person and everybody under them), plus *Direct reports* for people with nobody below them. Each shows *submitted of total*; tap a row to see only that team's night holds.
 
-## 🪪 Team members: profile and calendar of your people
+## 📇 Team members: profile and calendar of your people
 
-An admin can give a line manager the right **Can see Profile & Calendar of own team** (Admin Panel → Users → the manager → 🔐 Menu access → *Extra rights*). With it you get **🪪 Team members** in the 👤 menu:
+An admin can give a line manager the right **Can see Profile & Calendar of own team** (Admin Panel → Users → the manager → 🔐 Menu access → *Extra rights*). With it you get **📇 Team members** in the 👤 menu:
 
 - a searchable list of **only the people below you** (direct and indirect reports);
 - **👤 Profile** opens their profile and **📅 Calendar** their attendance calendar (times, locations, leave, night holds). Both are **read only**;

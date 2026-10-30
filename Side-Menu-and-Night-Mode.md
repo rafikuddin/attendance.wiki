@@ -7,7 +7,7 @@ Tap the **👤** button at the top right of Home. A panel slides in from the rig
 - **Menu** – Home, Attendance, Leave, Night Hold, Calendar, Team (managers only), Notices (with the unread count), My Reports, Target vs Collection. A **🔒** means an admin has locked that menu for you.
 - **Settings** – My Profile, Change Password, Attendance reminders (On/Off), *Manual entry* and *Update app* when they are available, and **Admin Panel** for admins. Admin Panel has a **sub-menu**: tap it (▾ / ▸) to show or hide its tabs, and tap a tab to open it directly. The search box finds the tabs too. In the slim icon strip, tapping 🛠 opens the Admin Panel.
 
-An admin can change the **order** of the menus, **hide** entries, **add their own menus** and rearrange the **Home screen** sections in *Admin Panel → 🧭 Menu* (see the [Admin Guide](Admin-Guide)).
+An admin can change the **order** of the menus, **hide** entries, **add their own menus** and rearrange the **Home screen** sections in *Admin Panel → 🗂 Menu* (see the [Admin Guide](Admin-Guide)).
 - **☀️ Light / 🌙 Dark** – the colour switch (below).
 - **Your name** at the bottom with a red **⎋** button to **log out** (it asks to confirm).
 - The round **›** button folds the panel into a slim strip of icons. Tap **‹** (or the 🔍) to open it again. The app remembers your choice.
@@ -29,6 +29,13 @@ Small motions make the app feel alive, on every screen:
 - **Cards have a soft shadow** in the accent colour.
 
 On **Team**, a bold accent **Team members** card shows everybody below you; tap it to see the full list.
+
+## Pop-ups, readability and tap sizes
+- **Pop-up dialogs** (confirmations, forms, pick lists) share one look: a soft rounded card in the app's colours, with buttons in the accent colour, in Light and Dark.
+- **Pictures in pop-ups** (selfies, leave applications) sit inside a margin with rounded corners.
+- **Text is easier to read.** The palest browns are darker, and each accent colour keeps the same contrast as the original Clay.
+- **Bottom bar labels** shrink to fit on small phones instead of wrapping.
+- **Small buttons are bigger** (the round back / refresh / bell / menu buttons, the Admin tabs, the side-menu fold button and the Night Hold date button) so they are easier to tap.
 
 ## For admins
 Nothing to set up on the server. Update the app (see [[Updating the App]]) and the new menu and colours appear.
