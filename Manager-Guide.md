@@ -8,6 +8,7 @@ Open **Team** (bottom bar — managers only).
 
 - **Status today** for each direct report: Present · Late · On Leave · Absent · Off · Pending.
 - Their **selfie and location** for today.
+- For a **driver**: the **🚗 car meter** picture and km from the morning, and the **🏁 day end** (time, km, **km driven**, and the picture) once it is sent, or *🏁 Day end · not yet* until then. Tap a line to open its picture.
 - A **live roll-up** for any report who manages a team of their own.
 - **Drill down:** tap a manager to see their team, all the way down to individual employees.
 - **Team Today numbers** (Present, Late, On Leave, Off, Absent, Pending, and the *members* total) count **everybody below you at every level, line managers included**. **Tap a number** to see the names behind it, in a full-height list with a **search box** (name or ID). Each row shows the person's initials, name, Employee ID, **base name** (from their Profile) and the time (or leave type). **Tap a person to open their calendar** (admins get the full view; a line manager needs the *Team members* right from an admin).
@@ -42,7 +43,7 @@ Open **Notices** (bell on Home) and tap **✍️ Post a notice**. Only **you and
 | Item | Visible to |
 |---|---|
 | Selfies and leave-application pictures | The person and every supervisor above them |
-| A driver's **car meter picture** and km | The driver and every supervisor above them |
+| A driver's **car meter picture** and km, and the **day end** picture, km and km driven | The driver and every supervisor above them |
 | Profile photo | The person, supervisors above them, admins |
 | Team views | Only down your own chain |
 

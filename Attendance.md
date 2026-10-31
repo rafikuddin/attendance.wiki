@@ -65,6 +65,21 @@ Good to know:
 - The app must be updated: an old app cannot take the meter picture, and the server then refuses a driver's attendance.
 - Your admin can switch the **number reading** off if the meters cannot be read (Admin Guide → Entry); the picture itself is still required.
 
+### 🏁 Day end (end of the work day)
+When your work day is over, a driver also sends a **Day End**. It needs **no selfie and no location**, only a new picture of the car meter:
+
+1. Open **Mark Attendance**. Once your attendance is marked, the page shows the **🏁 Day end** card.
+2. Tap **📷 Start Day End**. The back camera opens. Hold the phone close to the car meter, tap the picture to focus (🔦 for light) and tap **📷 Capture car meter**.
+3. The phone reads the km number exactly as in the morning (**✅ Car meter verified · 123789 km**, and how many km the car went since this morning's picture). When it finds a number the **🏁 Submit Day End** button appears. **Without a verified meter picture there is no Submit Day End button.** If you see ❌ *No km number could be read*, use **🔄 Retake car meter**.
+4. Tap **🏁 Submit Day End**. You see *🏁 Day end submitted* with the time and **Driven today: N km** (the day end km minus this morning's km).
+
+Good to know:
+- Only for drivers, only **after** today's attendance is marked, and only **once a day**. It must be sent on **the same date as the attendance** (before midnight): after midnight the date has changed and there is no attendance for the new date.
+- *Today's status* (Attendance and Home) then shows **🏁 Day end · time · km · N km driven · tap to see the picture**. Until the day end is sent, Home shows *🏁 Day end not sent yet* as a reminder. Your line managers see the same line on your card in **Team** (*🏁 Day end · not yet* until it is sent).
+- The distance is worked out from the two km numbers. If one of them could not be read, or the day end number is lower than the morning one, no distance is shown (the pictures are still saved). When your new number is lower than this morning's, the phone warns you under the picture, so a misread number can be retaken.
+- The app must be updated: an old app has no Day End step.
+- The admin's **number reading** switch (Admin Guide → Entry) applies to the day end picture too.
+
 ## 👁 Live check (before the selfie)
 The **📸 Capture Selfie** button is hidden at first. Look at the front camera: the screen asks you to do **two quick things** (*blink*, *turn your head to one side* or *smile*, picked at random). When you have done them the button appears and you have 30 seconds to use it. This shows a real person is there, not a photo. Nothing leaves the phone for this check. If your phone cannot do it, the button simply shows. **Your admin can switch this check off** (Admin Guide → Entry); then the button shows as soon as the camera opens.
 
