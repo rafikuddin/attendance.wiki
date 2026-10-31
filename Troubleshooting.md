@@ -11,6 +11,7 @@ Find your problem in the table. Still stuck? Ask your admin.
 | **"Many people are asking for codes right now"** | The app-wide limit of 20 reset codes an hour was reached. Try again later, or ask an admin to reset the password |
 | **"Getting your location…" takes long** | Switch Location ON (High accuracy), go near a window or outside. After 45 seconds tap **Retry**. See [[Attendance]] |
 | **Capture Selfie button does not appear** | Do what the camera picture asks (blink / turn your head / smile) with only your face in view, in good light; take off sunglasses or a mask. After 15 seconds it restarts by itself. |
+| **Driver: no Submit button** | A driver's Submit button only shows after the **car meter picture** is verified. Take the selfie, then use the second card (back camera) to take the meter picture. If it says *No km number could be read*: move closer, hold steady, avoid shine, use 🔦, tap the picture to focus, then **Retake car meter**. The app must be the latest version. See [[Attendance]] |
 | **"Location (GPS) is switched off"** | Turn Location on from the quick settings, then tap Retry |
 | **"A fake / mock location was detected"** | Turn off any fake-GPS app, then retry |
 | **"Too many wrong passwords"** | Wait the 15 minutes shown, or ask an admin to reset your password |
@@ -28,6 +29,7 @@ Find your problem in the table. Still stuck? Ask your admin.
 | **An admin action asks for a password** | Menu access, Active/Inactive, a notice for everyone, removing a notice and editing a profile or photo need **your own** password; after one correct entry it is not asked again for 15 minutes |
 | **"That APK is signed with a different key"** | `RELEASE_CERT_SHA256` is set and the APK was signed with another key. Use the build signed with your four signing secrets, or clear the Script Property if you really changed the key |
 | **"The signing certificate fingerprint is missing"** | The phone you publish from runs an older app version. Update it first |
+| **A driver's meter can never be read** | Admin Panel → Entry → 🚗 Car meter check → turn the **number check OFF**: the picture is still required but any picture is enough. Or tell the driver to photograph the km counter alone, close and sharp |
 | **Admin Panel isn't in the 👤 menu** | The person's **Role** cell must say `admin`; then refresh Home once |
 | **App behaves the old way after editing `Code.gs`** | Deploy a **New version** |
 | **Nothing is written to the Sheet** | The script must be bound to the Sheet or `SHEET_ID` set; run `setup` once |

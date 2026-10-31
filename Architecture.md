@@ -40,7 +40,7 @@ App ──POST {action, token, …}──▶ [Cloudflare Worker, optional: adds 
 | Tab | Columns / purpose |
 |---|---|
 | Users | Username, Password(hash), Name, Manager, TokenEpoch, Role, MustChange, AppVersion, AppCode, LastSeen |
-| Attendance | One row per check-in (server time, GPS, address, selfie id) |
+| Attendance | One row per check-in (server time, GPS, address, selfie id, face result; a driver's rows also **Meter** = car meter picture id and **MeterKm** = the km the phone read) |
 | Leaves | Requests, status, application picture id |
 | NightHold | One row per night per person |
 | Notices · Holidays · Profiles | Admin notices, custom holidays, profile data |
@@ -69,7 +69,8 @@ app/
       LiveLocation.kt       Reliable live GPS fix
       Reminders.kt          Notification-bar reminders (WorkManager)
       MainActivity.kt       Home
-      AttendanceActivity.kt Selfie + location check-in
+      AttendanceActivity.kt Selfie + location check-in (drivers: + car meter picture)
+      MeterCheck.kt         Reads the km number from a driver's car meter picture (ML Kit, on the phone)
       LeaveActivity.kt      Leave + balances
       NightHoldActivity.kt  Night hold
       CalendarActivity.kt   Calendar

@@ -105,5 +105,8 @@ Script Property **`LIVE_CHECK`**: `off` switches the blink / turn / smile check 
 
 Script Property **`FACE_THRESHOLD`**: a number from 20 to 90 (percent). A selfie that scores lower than this against the person's reference is flagged *Mismatch*. The default is 50. Higher = stricter (more flags on honest people), lower = looser. Read the scores in the Attendance sheet's **Face** column for a few weeks, then set it. The face check itself only works when the model file `face_model.tflite` is in the app.
 
+## Car meter check (drivers)
+Script Property **`METER_CHECK`**: set to `off` to stop the phones from looking for a km number in a driver's car meter picture (the picture itself is still required). Leave it empty (or delete it) for the normal check. A person is a driver when the Users sheet **Role** cell (column F) says `driver`, or when an admin ticked **Driver** in Menu access. Admins normally use the button in Admin Panel → Entry → 🚗 Car meter check. Phones pick the change up the next time they open Attendance. The Attendance sheet gets two new columns the first time a driver submits: **K = Meter** (the Drive file id of the picture) and **L = MeterKm** (the km the phone read, empty when it could not).
+
 ## Leave picture check
 Script Property **`LEAVE_ATTACHMENT_CHECK`**: set to `off` to stop the phones from checking that the leave-application picture is really a leave application (the Apply button then shows as soon as a picture is attached). Leave it empty (or delete it) for the normal check. Phones pick the change up the next time the Leave screen loads.

@@ -49,6 +49,22 @@ Related: [[Leave]] · [[Night Hold]] · [[Troubleshooting]]
 ## 📝 Late reason
 If your attendance is marked **⏰ Late Present**, a pop-up asks **why you were late** straight after you submit. **You must write the reason** (3–200 characters): the pop-up cannot be closed without it, and it comes back until you do. After that a line **📝 Add late reason** appears under *Today's status* (Home and the Attendance screen). Tap it, write why you were late (3–200 characters) and press OK. You can change the text the same day. Your line manager sees it on your card in **Team**, and managers and admins see it on that day in your **Calendar**. It is kept on the *LateReasons* tab of the Google Sheet.
 
+## 🚗 Drivers: the car meter picture
+If your admin gave you the **Driver** right, Attendance has **two steps**:
+
+1. **Selfie** with the front camera (the live check works as usual).
+2. As soon as the selfie is taken, the page scrolls down and the **back camera** opens in a second card. Hold the phone close to the **car meter** (the km counter) so the digits are sharp and fill the picture. Tap the picture to focus; tap **🔦** for light. Then tap **📷 Capture car meter**.
+
+The phone now **reads the km number** from the picture. When it finds one you see **✅ Car meter verified · 123456 km** and the **Submit Attendance** button appears (it also waits for the location, as always). **Without a verified meter picture there is no Submit button.**
+
+If you see **❌ No km number could be read**: tap **🔄 Retake car meter**, move closer, hold the phone steady, avoid the shine on the glass and use 🔦 in the dark. You can retake the meter picture as often as you like, and retaking the **selfie** does not throw the meter picture away.
+
+Good to know:
+- The meter picture is kept with your attendance. You see it on **Today's Status** (*🚗 Car meter · 123456 km · tap to see the picture*), and your line managers see it on your card in **Team**.
+- If the phone cannot run the reader (no Google Play services model yet), the picture is accepted without a number.
+- The app must be updated: an old app cannot take the meter picture, and the server then refuses a driver's attendance.
+- Your admin can switch the **number reading** off if the meters cannot be read (Admin Guide → Entry); the picture itself is still required.
+
 ## 👁 Live check (before the selfie)
 The **📸 Capture Selfie** button is hidden at first. Look at the front camera: the screen asks you to do **two quick things** (*blink*, *turn your head to one side* or *smile*, picked at random). When you have done them the button appears and you have 30 seconds to use it. This shows a real person is there, not a photo. Nothing leaves the phone for this check. If your phone cannot do it, the button simply shows. **Your admin can switch this check off** (Admin Guide → Entry); then the button shows as soon as the camera opens.
 

@@ -42,6 +42,7 @@ Open **Notices** (bell on Home) and tap **✍️ Post a notice**. Only **you and
 | Item | Visible to |
 |---|---|
 | Selfies and leave-application pictures | The person and every supervisor above them |
+| A driver's **car meter picture** and km | The driver and every supervisor above them |
 | Profile photo | The person, supervisors above them, admins |
 | Team views | Only down your own chain |
 
