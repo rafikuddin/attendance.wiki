@@ -15,6 +15,8 @@ Find your problem in the table. Still stuck? Ask your admin.
 | **Driver: no "Submit Day End" button** | It only shows after the new **car meter picture** is verified. Tap **📷 Start Day End**, take the meter picture with the back camera and fix a *No km number could be read* with **Retake car meter** (closer, steady, no shine, 🔦). The 🏁 Day end card only shows for a driver **after today's attendance is marked**, and not any more once the day end is sent. The app must be the latest version. See [[Attendance]] |
 | **"Mark your attendance first: the day end comes after it."** | There is no attendance row for today's date. The day end belongs to the date of the attendance, so it cannot be sent after midnight for yesterday's attendance. If a driver's day ran past midnight, an admin can type the time into column **M** and the km into column **O** of that attendance row by hand |
 | **"Day end already submitted today (…)"** | The day end can be sent once a day; the first one stands. To correct a wrong km an admin edits column **O** of that row (the km driven is worked out again from it) |
+| **Team: picking a day shows "needs the latest Code.gs"** | The script is older than the app. Paste the new `Code.gs` and deploy a **New version** (see [[Configuration]]) |
+| **"Choose a date up to today."** | The Team screen can show today or any earlier day, not a future day |
 | **"Location (GPS) is switched off"** | Turn Location on from the quick settings, then tap Retry |
 | **"A fake / mock location was detected"** | Turn off any fake-GPS app, then retry |
 | **"Too many wrong passwords"** | Wait the 15 minutes shown, or ask an admin to reset your password |

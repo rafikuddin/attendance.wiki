@@ -7,7 +7,8 @@ A **manager** is anyone whose username appears in another user's **Manager** col
 Open **Team** (bottom bar — managers only).
 
 - **Status today** for each direct report: Present · Late · On Leave · Absent · Off · Pending.
-- Their **selfie and location** for today.
+- Their **selfie and location** for the day shown. **Tap the small selfie** to see it big. **Tap the address** (underlined) to open the place on the map; with no address the coordinates are shown and open the map the same way.
+- **📅 Look at an earlier day.** Under *TEAM TODAY* a date bar shows the day: **‹** the day before, the **date** (tap it to pick any day up to today), **›** the day after, and **Today** to come back. The numbers, the hero card and the whole attendance list change to that day: status, time, selfie, address, late reason, and for a day that is over nobody is *Pending* any more. Friday and holidays show *Off*; *Own attendance: N day(s) this month* counts up to that day. Tap a sub-manager and you see that team on the same day. The **🌙 Night hold** block keeps its own date chip, and the **leave requests** list always shows the requests as they are now.
 - For a **driver**: the **🚗 car meter** picture and km from the morning, and the **🏁 day end** (time, km, **km driven**, and the picture) once it is sent, or *🏁 Day end · not yet* until then. Tap a line to open its picture.
 - A **live roll-up** for any report who manages a team of their own.
 - **Drill down:** tap a manager to see their team, all the way down to individual employees.
