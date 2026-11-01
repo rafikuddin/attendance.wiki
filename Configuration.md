@@ -110,5 +110,18 @@ Script Property **`FACE_THRESHOLD`**: a number from 20 to 90 (percent). A selfie
 ## Car meter check (drivers)
 Script Property **`METER_CHECK`**: set to `off` to stop the phones from looking for a km number in a driver's car meter picture (the picture itself is still required). Leave it empty (or delete it) for the normal check. A person is a driver when the Users sheet **Role** cell (column F) says `driver`, or when an admin ticked **Driver** in Menu access. Admins normally use the button in Admin Panel → Entry → 🚗 Car meter check. Phones pick the change up the next time they open Attendance. The Attendance sheet gets two new columns the first time a driver submits: **K = Meter** (the Drive file id of the picture) and **L = MeterKm** (the km the phone read, empty when it could not). The first **Day End** adds three more: **M = DayEndTime** (server time), **N = DayEndMeter** (the Drive file id of the second picture) and **O = DayEndKm** (the km read from it, empty when none). They are written into the driver's own row for that day, as plain text. The km driven is **not stored**: it is `O − L`, worked out each time it is shown, so a km you correct by hand in the sheet is picked up by itself. A day end exists only if column M of the row has a time. The day end has no cut-off time: it goes into today's row, or into **yesterday's** row while the driver has no attendance for today yet (work that ran past midnight; the time is then saved as e.g. `12:35:00 AM (next day)`).
 
+## Movement tracking
+Constants at the top of the MOVEMENT TRACKING section of `Code.gs` (change, then deploy a new version):
+
+| Constant | Default | Meaning |
+|---|---|---|
+| `TRACK_EVERY_MINUTES` | `10` | How often a tracked phone sends a point. Phones are told in every answer; a running service takes a new value the next time it starts |
+| `TRACK_MAX_POINTS_PER_DAY` | `200` | Most points kept for one person and day (10 minutes from 9 AM to 6 PM is about 55) |
+| `TRACK_MAX_POINTS_PER_UPLOAD` | `40` | Most points one request may carry |
+| `TRACK_KEEP_DAYS` | `90` | Rows older than this are deleted when the first row of a new day is made |
+| `TRACK_DRIVER_UNTIL_HOUR` | `6` | A driver whose Day End is still open after midnight is tracked until this hour of the next day |
+
+The stop time of everybody else is `ABSENT_AFTER_HOUR` (6 PM, see *Working time*). Who is tracked: the **Track movement** right in *Admin Panel → Users → Menu access* (stored as `+track` in the Users sheet, column K). Data: the **Track** sheet (created by the first point): *Date, Username, Name, Count, LastTime, LastLat, LastLng, Points*. **One row per person per day**; the *Points* cell holds `hh:mm:ss,lat,lng,accuracy` pieces joined by `|` (a driver's points after midnight start with `+`). Do not edit the cells by hand; delete a whole row if you must.
+
 ## Leave picture check
 Script Property **`LEAVE_ATTACHMENT_CHECK`**: set to `off` to stop the phones from checking that the leave-application picture is really a leave application (the Apply button then shows as soon as a picture is attached). Leave it empty (or delete it) for the normal check. Phones pick the change up the next time the Leave screen loads.

@@ -55,6 +55,16 @@ A person with the **Driver** right takes a back-camera picture of the car meter 
 
 **Who is a driver?** Either *Users → the person → 🔐 Menu access → EXTRA RIGHTS → 🚗 Driver*, then Save (or tick it for several people at once from the multi-select), **or** write the word `driver` in the person's **Role** cell of the Users sheet (column F, the same column where an admin has `admin`; spaces and capitals do not matter). With the Role cell the person's card shows *🚗 Driver (Role column)* and the tick in Menu access is fixed: to take the right away, clear the Role cell. The person sees the change the next time they open Attendance; their phone must have the updated app. **A driver has no cut-off times:** never marked *Late*, never switched to *Absent* at 6 PM (shown *Pending* until the day is over), and can send attendance and the Day End at any hour, also after midnight (the Day End then closes the day before). See [[Attendance]] and [[Configuration]].
 
+### 📍 Movement tracking (Track movement)
+Tick **📍 Track movement** for a person: *Users → the person → 🔐 Menu access → EXTRA RIGHTS → 📍 Track movement*, then Save (or tick it for several people at once from the multi-select; a bulk save **replaces** everybody's extra rights, so tick the other rights again as well). The person's card then shows *📍 Movement is tracked…*.
+
+- **What happens:** after that person submits attendance, their phone shares its location **every 10 minutes** until **6 PM**. **A driver** is tracked until the **Day End** is sent (6 AM of the next day at the latest). Nothing is shared before attendance, after the stop time, or for people without the tick.
+- **What the person sees:** a one-time message explaining it, and a permanent notification “📍 Sharing your location” while it is on. **Tell your staff before you switch it on**, and check what your local rules and contracts say about location data.
+- **Who sees the route:** the person (tap the notification), every line manager above them (*Team → the person's card → 🛰️ Movement*), and admins. Each day is one row in the **Track** sheet (see [[Configuration]]); rows older than 90 days are deleted automatically.
+- **It needs:** the updated app **and** the updated `Code.gs` (a new deployment), the phone's **Location** switched on and the app's battery use set to **Unrestricted**. No “allow all the time” location permission is asked: tracking starts while the app is open (right after the attendance) and goes on in the background. If a phone kills the app, the points are missing until the app is opened again. See [[Troubleshooting]].
+- **To stop it:** untick the right and Save; the phone stops at its next contact with the server, and the Team card stops showing the line.
+
+
 Choose **when people may submit** a night hold — for example *9 PM → 6 AM* or *8 PM → 5 AM*. If the closing hour is earlier than the opening hour, the window runs through midnight. The server enforces it, and **every phone updates its Night Hold screen text automatically**.
 
 ### Manual entry for a chosen date

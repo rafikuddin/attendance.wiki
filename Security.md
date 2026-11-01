@@ -8,6 +8,7 @@ How the app protects people and data — and what it cannot protect.
 |---|---|
 | **Passwords** | Stored only as salted **PBKDF2-SHA256** hashes (150000 rounds, unpredictable salt). The app never saves your password |
 | **Sessions** | A signed token (encrypted with the Android Keystore), expires in 30 days, renewed while you use the app, dead the moment you change your password, log out, or an admin revokes it |
+| **Movement tracking** | Only for people an admin ticked. The phone shows a permanent notification and asks the person once; it needs no “all the time” location permission. Points are kept only after attendance and until 6 PM (a driver: the Day End), fake-GPS fixes are dropped, only the person, the managers above them and admins can read them, and rows older than 90 days are deleted. Tell your staff before you switch it on |
 | **Weak passwords** | Too short or easy (`1234`, `12345678`, the username…) or admin-given → accepted once, then the server refuses **everything** except choosing a new password or signing out |
 | **Brute force** | 5 wrong passwords pause the account 15 minutes, counted under a lock so parallel guesses can't slip through |
 | **Photos & locations** | Selfie required, JPEG only, size-limited; coordinates must be real and inside the allowed area; fake-GPS flag rejected |

@@ -88,6 +88,17 @@ Good to know:
 - The app must be updated: an old app has no Day End step.
 - The admin's **number reading** switch (Admin Guide → Entry) applies to the day end picture too.
 
+## 📍 Movement tracking (only if your admin switched it on for you)
+If your admin ticked **Track movement** for your account, your phone shares its location **every 10 minutes after you submit your attendance**, and the app tells you so:
+
+- The first time, a message explains what is shared and until when. Tap **OK**.
+- While it is on, a **notification “📍 Sharing your location”** stays in the notification bar. Tapping it opens the app.
+- It stops **at 6 PM**. **A driver** is tracked until the **Day End** is sent (and not later than 6 AM of the next day, in case the Day End was forgotten).
+- Nothing is shared **before** you submit attendance, **after** the stop time, or **without** the admin's tick. Signing out stops it at once.
+- **Tap the notification** to see your own route today: the points, the distance and the places on the map. Your line managers above you and the admins can see it too.
+
+For it to work: keep **Location switched on**, and set the app's battery use to **Unrestricted** (Android Settings → Apps → SAM BOND → Battery) so the phone does not stop it. On some brands also allow *Autostart* / *Run in background*. If the phone stops the app, tracking continues when you open the app again; the time in between has no points. You need the updated app. See [[Manager Guide]] and [[Admin Guide]].
+
 ## 👁 Live check (before the selfie)
 The **📸 Capture Selfie** button is hidden at first. Look at the front camera: the screen asks you to do **two quick things** (*blink*, *turn your head to one side* or *smile*, picked at random). When you have done them the button appears and you have 30 seconds to use it. This shows a real person is there, not a photo. Nothing leaves the phone for this check. If your phone cannot do it, the button simply shows. **Your admin can switch this check off** (Admin Guide → Entry); then the button shows as soon as the camera opens.
 

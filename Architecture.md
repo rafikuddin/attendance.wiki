@@ -43,6 +43,7 @@ App ──POST {action, token, …}──▶ [Cloudflare Worker, optional: adds 
 | Attendance | One row per check-in (server time, GPS, address, selfie id, face result; a driver's rows also **Meter** = car meter picture id and **MeterKm** = the km the phone read; and, once the driver sends the day end, **DayEndTime**, **DayEndMeter**, **DayEndKm** in columns M–O) |
 | Leaves | Requests, status, application picture id |
 | NightHold | One row per night per person |
+| Track | Movement tracking: one row per person per day (Date, Username, Name, Count, LastTime, LastLat, LastLng, Points). *Points* is one text cell `hh:mm:ss,lat,lng,accuracy` pieces joined by a vertical bar. Created by the first point, rows older than 90 days are deleted |
 | Notices · Holidays · Profiles | Admin notices, custom holidays, profile data |
 | ManualEntry | Id, Kind, Date, Scope, Target, Time, CreatedBy, CreatedOn, Active |
 
@@ -70,6 +71,8 @@ app/
       Reminders.kt          Notification-bar reminders (WorkManager)
       MainActivity.kt       Home
       AttendanceActivity.kt Selfie + location check-in (drivers: + car meter picture, and the Day End picture at the end of the day)
+      Tracking.kt           Movement tracking: sync, the foreground service with its notification, the points waiting to be sent
+      TrackActivity.kt      One person's movement on one day (points, km, route on the map)
       MeterCheck.kt         Reads the km number from a driver's car meter picture (ML Kit, on the phone)
       LeaveActivity.kt      Leave + balances
       NightHoldActivity.kt  Night hold
