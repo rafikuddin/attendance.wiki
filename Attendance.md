@@ -49,6 +49,14 @@ Related: [[Leave]] · [[Night Hold]] · [[Troubleshooting]]
 ## 📝 Late reason
 If your attendance is marked **⏰ Late Present**, a pop-up asks **why you were late** straight after you submit. **You must write the reason** (3–200 characters): the pop-up cannot be closed without it, and it comes back until you do. After that a line **📝 Add late reason** appears under *Today's status* (Home and the Attendance screen). Tap it, write why you were late (3–200 characters) and press OK. You can change the text the same day. Your line manager sees it on your card in **Team**, and managers and admins see it on that day in your **Calendar**. It is kept on the *LateReasons* tab of the Google Sheet.
 
+## 🚗 Drivers: no cut-off times
+For a driver the clock never decides anything:
+- **Never Late.** A driver's attendance at 9:30 AM (or any hour) is **✅ Present**. No *Late Present*, no late-reason pop-up, and the reminder never says you are late. The Team, Calendar, Home and Excel reports show a driver as Present.
+- **Never Absent by the clock.** After 6 PM a driver who has not marked attendance still shows **⏳ Not marked yet** (Pending) and the camera stays open: you can submit attendance at any hour of the day. Only once the day is over (midnight) a day without attendance counts as Absent, like for everybody.
+- **Day end at any hour**, also after midnight (see *Day end* below).
+- Managers are not reminded about drivers who have not marked yet.
+Drivers are the people with the **Driver** right (or the word `driver` in the Role cell). Everybody else keeps the normal cut-offs.
+
 ## 🚗 Drivers: the car meter picture
 If your admin gave you the **Driver** right, Attendance has **two steps**:
 
@@ -74,7 +82,7 @@ When your work day is over, a driver also sends a **Day End**. It needs **no sel
 4. Tap **🏁 Submit Day End**. You see *🏁 Day end submitted* with the time and **Driven today: N km** (the day end km minus this morning's km).
 
 Good to know:
-- Only for drivers, only **after** today's attendance is marked, and only **once a day**. It must be sent on **the same date as the attendance** (before midnight): after midnight the date has changed and there is no attendance for the new date.
+- Only for drivers, only **after** your attendance is marked, and only **once a day**. **There is no cut-off time:** you can send it at any hour. If your work runs **past midnight**, the day end still closes **the day before**: with no attendance for the new date yet, the 🏁 card says *The day end for 31 Oct was not sent* and its button **🏁 Send Day End for 31 Oct** opens the back camera (the selfie form steps aside until it is sent). The time is saved as e.g. *12:35:00 AM (next day)* and the distance is that day's. As soon as you mark the new day's attendance, the day end belongs to the new day.
 - *Today's status* (Attendance and Home) then shows **🏁 Day end · time · km · N km driven · tap to see the picture**. Until the day end is sent, Home shows *🏁 Day end not sent yet* as a reminder. Your line managers see the same line on your card in **Team** (*🏁 Day end · not yet* until it is sent).
 - The distance is worked out from the two km numbers. If one of them could not be read, or the day end number is lower than the morning one, no distance is shown (the pictures are still saved). When your new number is lower than this morning's, the phone warns you under the picture, so a misread number can be retaken.
 - The app must be updated: an old app has no Day End step.
