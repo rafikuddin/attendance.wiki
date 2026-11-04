@@ -28,11 +28,12 @@ The **Calendar** shows the pay period (**26th → 25th**) at a glance, with a di
 | Present | Attendance marked on time |
 | Late | Marked from 9:10 AM |
 | Leave | Approved leave |
+| Leave waiting | A leave request that has not been approved yet (pale circle) |
 | Friday off | Weekly off |
 | 🎉 Holiday | A holiday an admin added (the name is shown) |
 | Absent | Nothing marked by 6:00 PM |
 | 🌙 Night hold | A night hold was submitted |
 
-A **key** under the calendar names every colour, so you never have to guess. Tap any date for details, including that day's night-hold status.
+A **key** under the calendar names every colour (Present, Late, Absent, Leave, Leave waiting, Holiday, Friday off, 🌙 Night hold), so you never have to guess. The numbers stay readable in Light and Dark mode. Tap any date for details, including that day's night-hold status.
 
 Related: [[Attendance]] · [[Leave]] · [[Night Hold]]

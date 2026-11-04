@@ -40,7 +40,9 @@ On **Team**, a bold accent **Team members** card shows everybody below you; tap 
 ## For admins
 Nothing to set up on the server. Update the app (see [[Updating the App]]) and the new menu and colours appear.
 
-## Password and search boxes
+## Text boxes, search and messages
 
 - **Password fields** are labelled fields: the label sits in the box, then lifts into the top edge when you tap it, with a show/hide eye. They look the same on the sign-in page, create account, forgot / change password and the admin password confirmations, in Light and Dark.
+- **Every other text box** (Leave, Night Hold, My Profile, the Admin Panel and the pop-up forms) has the same soft rounded outline, which turns to your accent colour while you type, in Light and Dark.
+- **Empty lists and errors** (*No notices right now*, *Could not load*) are shown on a card with an icon, so they are easy to read.
 - **Search** (side menu, Admin → Users, My Team, pick lists) is a search icon that opens into the field when you tap it. Tap **✕** to clear; with an empty box it folds back into the icon.
