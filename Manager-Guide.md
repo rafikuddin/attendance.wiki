@@ -8,7 +8,7 @@ Open **Team** (bottom bar — managers only).
 
 - **Status today** for each direct report: Present · Late · On Leave · Absent · Off · Pending.
 - Their **selfie and location** for the day shown. **Tap the small selfie** to see it big. **Tap the address** (underlined) to open the place on the map; with no address the coordinates are shown and open the map the same way.
-- **📅 Look at an earlier day.** Under *TEAM TODAY* a date bar shows the day: **‹** the day before, the **date** (tap it to pick any day up to today), **›** the day after, and **Today** to come back. The numbers, the hero card and the whole attendance list change to that day: status, time, selfie, address, late reason, and for a day that is over nobody is *Pending* any more. Friday and holidays show *Off*; *Own attendance: N day(s) this month* counts up to that day. Tap a sub-manager and you see that team on the same day. The **🌙 Night hold** block keeps its own date chip, and the **leave requests** list always shows the requests as they are now.
+- **📅 Look at an earlier day.** Under *TEAM TODAY* a date bar shows the day: **‹** the day before, the **date** (tap it to pick any day up to today), **›** the day after, and **Today** to come back. The numbers, the hero card and the whole attendance list change to that day: status, time, selfie, address, late reason, and for a day that is over nobody is *Pending* any more. Friday and holidays show *Off*; *Own attendance: N day(s) this month* counts up to that day. Tap a sub-manager and you see that team on the same day. The **🌙 Night hold** block keeps its own date chip, and the **📝 Leave applications** tiles always count the current salary cycle.
 - For a **driver**: the **🚗 car meter** picture and km from the morning, and the **🏁 day end** (time, km, **km driven**, and the picture) once it is sent, or *🏁 Day end · not yet* until then. Tap a line to open its picture.
 - **Drivers have no cut-off times:** a driver is never *Late* and is *Pending* (not *Absent*) until the day is over, even after 6 PM; they can still submit at any hour. You are not reminded about drivers who have not marked yet. A driver's day end after midnight appears on the card of the **day it closes** (time *… (next day)*).
 - For a person your admin set to **📍 Track movement**: a line **🛰️ Movement · 14 points · last 04:50 PM · tap to see the route** (for the day shown in the date bar; *no points yet* until the first one arrives). Tap it to open the **📍 Movement** screen: a day bar (‹ ›, tap the date to pick a day), the number of points, the **km moved**, one line per point (*time · metres from the previous point · ±accuracy*, *stayed* when the step is under 25 m), and **🗺️ See the route on the map** (opens Google Maps with the whole day as one route). Tap a line to see that spot on the map. The phone sends a point every 10 minutes after the attendance until 6 PM (a driver until the Day End), so gaps mean the phone was off, had no internet, or stopped the app. Only the person, the managers above them and admins can open it.
@@ -18,11 +18,10 @@ Open **Team** (bottom bar — managers only).
 
 ## Approving leave
 
-- Your Team screen lists leave requests from **everyone below you** (direct reports and people further down).
+- The **📝 Leave applications** tiles at the top of your Team screen count the leave requests of **everyone below you** (direct reports and people further down). You approve and reject there (see the next section).
 - Tap a sub-manager to see just their team's requests.
-- **Pending requests are listed first.** Decided ones show **Approved by <name> · date** (or Rejected by).
-- Open a request, view **📎 the leave application picture**, then **Approve** or **Reject**.
-- You can also decide from the **📝 Leave applications** tiles at the top of the Team screen: tap **⏳ Pending** (see the next section).
+- Tap **⏳ Pending** to go through the requests that are waiting. Tap **✅ Approved** or **❌ Rejected** to see who decided and when (**Approved by <name> · date**, or Rejected by).
+- On a request tap **📎 View leave application** to see the picture, then **Approve** or **Reject**.
 
 | Rule | Detail |
 |---|---|
@@ -71,7 +70,8 @@ Between the Team Today numbers and **🌙 Night hold** you see **📝 Leave appl
 - **Tap a tile** to open the list: name, leave type and days, dates, reason, the 📎 application picture and who decided. A search box (name or ID) appears when the list is long.
 - A **pending** request can be **approved or rejected right there**. The list and the numbers update by themselves, so you can go through the pending ones one after another.
 - The cycle is always the **current** one, whichever day you picked in the date bar.
-- The **Leave Requests** list further down the screen is unchanged: every request, pending first.
+- A pending request whose leave days are in **another** salary cycle (an old one nobody decided, or one for a later month) is not in the numbers, but it is never lost: a line under the tiles says how many there are, and the **⏳ Pending** list shows them under **Pending in other salary cycles**, so you can decide them too.
+- There is no separate *Leave Requests* list at the bottom of the Team screen any more: the three tiles replace it.
 
 ## 🌙 Night hold summary
 Under the Team Today numbers and the Leave applications tiles, the **🌙 Night hold** block shows the **latest night** (tonight once the night hold hours have opened, otherwise last night). It has four parts:
