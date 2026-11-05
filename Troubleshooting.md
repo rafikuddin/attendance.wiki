@@ -48,7 +48,7 @@ Find your problem in the table. Still stuck? Ask your admin.
 | **📱 SMS: "not set up" or nothing arrives** | Run `authorizeSms` once in Apps Script; save the key + Device ID in Admin → 📱 SMS; the spare phone must be on, online, with the SimGate app. See [[SMS Notifications]] |
 | **✉️ "E-mail is not allowed yet"** | In Apps Script run `authorizeEmail` once and approve. Then deploy a New version if you pasted new code |
 | **✉️ Someone did not get the report** | They need a valid **Email** in My Profile; check their spam folder; Google allows about 100 mails a day |
-| **A menu shows 🔒 "locked for your account"** | An admin locked it: Admin Panel → Users → 🔐 Menu access. Ask them to tick it again; then refresh Home |
+| **A menu is missing** (for example Leave, Calendar or Target vs Collection) | An admin may have locked it for you: a locked menu is not shown at all. Ask them to tick it again (Admin Panel → Users → 🔐 Menu access); then pull Home down to refresh |
 | **🎯 "Cannot use this file" when uploading** | Use the original `.xlsx` (not a photo or PDF). The first rows must hold the column names (Username + Target, or Collection Date + Collection Amount) |
 | **🎯 Someone sees "no target or collection for you"** | Their Username in the Excel files must be the same as their app Username |
 | **Excel file will not open** | Re-download it; try Share and open in another app. Tell the developer which app complained |

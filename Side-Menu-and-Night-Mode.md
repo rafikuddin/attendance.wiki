@@ -4,7 +4,7 @@
 Tap the **👤** button at the top right of Home. A panel slides in from the right edge of the screen:
 
 - **🔍 Search** – type a few letters to find a menu quickly.
-- **Menu** – Home, Attendance, Leave, Night Hold, Calendar, Team (managers only), Notices (with the unread count), My Reports, Target vs Collection. A **🔒** means an admin has locked that menu for you.
+- **Menu** – Home, Attendance, Leave, Night Hold, Calendar, Team (managers only), Notices (with the unread count), My Reports, Target vs Collection. A menu your admin has locked for you is **not shown at all** (here, in the bottom bar and on Home), so a missing menu usually means it is locked: ask your admin.
 - **Settings** – My Profile, Change Password, Attendance reminders (On/Off), *Manual entry* and *Update app* when they are available, and **Admin Panel** for admins. Admin Panel has a **sub-menu**: tap it (▾ / ▸) to show or hide its tabs, and tap a tab to open it directly. The search box finds the tabs too. In the slim icon strip, tapping 🛠 opens the Admin Panel.
 
 An admin can change the **order** of the menus, **hide** entries, **add their own menus** and rearrange the **Home screen** sections in *Admin Panel → 🗂 Menu* (see the [Admin Guide](Admin-Guide)).
