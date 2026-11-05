@@ -22,6 +22,7 @@ Open **Team** (bottom bar — managers only).
 - Tap a sub-manager to see just their team's requests.
 - **Pending requests are listed first.** Decided ones show **Approved by <name> · date** (or Rejected by).
 - Open a request, view **📎 the leave application picture**, then **Approve** or **Reject**.
+- You can also decide from the **📝 Leave applications** tiles at the top of the Team screen: tap **⏳ Pending** (see the next section).
 
 | Rule | Detail |
 |---|---|
@@ -57,8 +58,23 @@ From **9:10 AM** you get *👥 N team members not marked yet* with the names, so
 Related: [[Leave]] · [[Admin Guide]]
 
 
+## 📝 Leave applications of the salary cycle
+Between the Team Today numbers and **🌙 Night hold** you see **📝 Leave applications**, with the cycle under it (for example *Current salary cycle · 26 Oct – 25 Nov*). Three tiles count the leave requests of **everybody below you**:
+
+| Tile | Counts |
+|---|---|
+| ⏳ **Pending** | requests still waiting for a decision |
+| ✅ **Approved** | requests that were approved |
+| ❌ **Rejected** | requests that were rejected |
+
+- A request belongs to the cycle when **any day of the leave falls inside it** (the cycle runs 26th to 25th). Salary is worked out from the leave days, so the tiles follow the days of the leave, not the day it was sent. A request for 24–28 Nov shows in the cycle that ends on 25 Nov and again in the next one.
+- **Tap a tile** to open the list: name, leave type and days, dates, reason, the 📎 application picture and who decided. A search box (name or ID) appears when the list is long.
+- A **pending** request can be **approved or rejected right there**. The list and the numbers update by themselves, so you can go through the pending ones one after another.
+- The cycle is always the **current** one, whichever day you picked in the date bar.
+- The **Leave Requests** list further down the screen is unchanged: every request, pending first.
+
 ## 🌙 Night hold summary
-Under the Team Today numbers, the **🌙 Night hold** block shows the **latest night** (tonight once the night hold hours have opened, otherwise last night). It has four parts:
+Under the Team Today numbers and the Leave applications tiles, the **🌙 Night hold** block shows the **latest night** (tonight once the night hold hours have opened, otherwise last night). It has four parts:
 
 - **Title line:** *Night hold* with what is shown under it (*One night*, or for a pay cycle for example *Current pay cycle · 26 Oct – 25 Nov*). For one night the **date button** on the right opens any earlier night.
 - **One switch for the view:** **Night** (one night), **Previous**, **Current** or **Next** pay cycle (26th to 25th). *Next* stays empty until those nights come.
