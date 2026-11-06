@@ -55,6 +55,7 @@ For a driver the clock never decides anything:
 - **Never Absent by the clock.** After 6 PM a driver who has not marked attendance still shows **⏳ Not marked yet** (Pending) and the camera stays open: you can submit attendance at any hour of the day. Only once the day is over (midnight) a day without attendance counts as Absent, like for everybody.
 - **Day end at any hour**, also after midnight (see *Day end* below).
 - Managers are not reminded about drivers who have not marked yet.
+- **No Leave balance on Home.** A driver's Home does not show the *LEAVE BALANCE* section (the heading and the four bars).
 Drivers are the people with the **Driver** right (or the word `driver` in the Role cell). Everybody else keeps the normal cut-offs.
 
 ## 🚗 Drivers: the car meter picture
