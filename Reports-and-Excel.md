@@ -7,6 +7,7 @@
 | **Everyone** | 👤 menu → **📊 My Reports** | Their **own** report |
 | **Managers** | 👤 menu → **📊 My Reports → 👥 My team** | Their own **plus everyone below them** |
 | **Admins** | Admin Panel → **📊 Report** | **Everyone** |
+| **Salary sheet** | The **💰 Salary sheet** card on the same screens | One row per person for a pay period (same people as above) |
 
 The server decides whose data you may have; nobody can get a report for someone outside their own line. The file layout is the same for all three.
 
@@ -20,6 +21,9 @@ The Report screen builds a real **`.xlsx`** file. Choose:
 4. Tap build, then **💾 Save** to your phone or **📤 Share**.
 
 File names: `attendance_<from>_to_<to>.xlsx` and `night_hold_<from>_to_<to>.xlsx`.
+
+> [!TIP]
+> Need the numbers for salary? Use the **💰 Salary sheet** card below the form (see the end of this page): one tap, one file, one row per person.
 
 ---
 
@@ -90,6 +94,31 @@ Three title lines (company name, **DSM/ZM & RSM/ASM Night Hold Report**, and the
 ### Sheet 2 — *Night Holds* (all records)
 
 Every record: night date · weekday · time · district · thana · hotel · location · latitude/longitude · **Entry** (*Normal* or *Manual*). Sorted by date, then username.
+
+---
+
+## 💰 Salary sheet
+
+One tap makes one Excel file for a whole **pay period** (26th to 25th), one row per person. It is on the **📊 My Reports** screen (card *💰 Salary sheet*) and on **Admin Panel → 📊 Report**. Tap **This pay period** (counted up to today) or **Last pay period**, then **💾 Save** or **📤 Share**.
+
+**Who is in the file:** a normal person gets their own row; a manager gets themselves and everyone below them; an admin gets everybody. Somebody made inactive stays in the file when their **last working day** is inside the period (days after it are not counted); somebody who left before the period is not in it.
+
+| Column | Meaning |
+|---|---|
+| **Present** | Days with an attendance (a Late day is also Present) |
+| **Late (part of Present)** | Present days after the late time; drivers are never late |
+| **Leave** and one column per leave type | Days of **approved** leave on days without an attendance, in total and by type |
+| **Absent** | A working day with no attendance and no approved leave (today stays *Pending* until it is over) |
+| **Day Off** | Fridays and the holidays set in the Admin Panel, when there is no attendance |
+| **Pending** | Today, until the day is over (a driver is pending until the end of the day) |
+| **Total Days** | Present + Leave + Absent + Day Off + Pending |
+| **Night Holds** | Night holds with a night date inside the period (manual entries included) |
+| **Driver km** | For a driver: day end km minus morning km, added up over the days where both numbers were read |
+
+A second sheet, **How to read**, explains the columns inside the file. File name: `salary_sheet_<from>_to_<to>.xlsx`.
+
+> [!NOTE]
+> The Users sheet has no joining date, so the days before a new person's first day show as **Absent**. The *Total Days* column is not added up in the Total row.
 
 ---
 

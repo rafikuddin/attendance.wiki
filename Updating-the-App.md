@@ -28,6 +28,9 @@ There are **three different things** to update. Do the ones that changed.
 > [!WARNING]
 > **Saving is not enough.** Without a new version, the live URL keeps running the old code.
 
+> [!TIP]
+> The app tells you whether this worked: **Admin Panel → 📲 App → 🖥 Server (Code.gs)** (and one line at the top of *Users*) shows the live `Code.gs` version, green *up to date* or an orange warning if the live script is older than the app.
+
 ## C. Publish the APK to everyone (in-app update)
 
 1. Download the new APK to your phone from the **Releases** page.

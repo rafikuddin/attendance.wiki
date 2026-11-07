@@ -41,6 +41,8 @@ Open **Notices** (bell on Home) and tap **✍️ Post a notice**. Only **you and
 
 **👤 menu → 📊 My Reports** — choose **👤 Only me** or **👥 My team** (you plus everyone below you), Attendance or Night hold, and a period. See [[Reports and Excel]].
 
+**💰 Salary sheet** (same screen, below the form): one tap, one Excel file for the whole pay period (26th to 25th) with you and everyone below you, one row each: Present, Late, Leave by type, Absent, Day Off, Night holds and, for drivers, the km driven.
+
 ## Who can see what
 
 | Item | Visible to |

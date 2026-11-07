@@ -40,6 +40,7 @@ Find your problem in the table. Still stuck? Ask your admin.
 | **A driver's meter can never be read** | Admin Panel → Entry → 🚗 Car meter check → turn the **number check OFF**: the picture is still required but any picture is enough. Or tell the driver to photograph the km counter alone, close and sharp |
 | **Admin Panel isn't in the 👤 menu** | The person's **Role** cell must say `admin`; then refresh Home once |
 | **App behaves the old way after editing `Code.gs`** | Deploy a **New version** |
+| **Admin Panel says ⚠ "The server runs an OLDER Code.gs" or "did not say which Code.gs it runs"** | The live script is older than the app. Paste the newest `Code.gs` over the old one in Apps Script, then **Deploy → Manage deployments → ✏️ → Version: New version → Deploy** (see [[Updating the App]], part B). Open the 📲 App tab again: the line turns green |
 | **Nothing is written to the Sheet** | The script must be bound to the Sheet or `SHEET_ID` set; run `setup` once |
 | **Someone forgot their password** | Admin Panel → Users → **Reset password** (also lifts a lockout) |
 | **Someone lost their phone** | In Apps Script run `revokeOneUser` (edit the username inside first) or `revokeEveryone` |
