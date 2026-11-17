@@ -13,6 +13,7 @@
 - [[Orders]]
 - [[Downloads]]
 - [[Profile and Calendar]]
+- [[Website Dashboard]]
 - [[Side Menu and Night Mode]]
 
 **👥 Managers**

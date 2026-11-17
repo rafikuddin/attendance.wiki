@@ -14,6 +14,7 @@ Open it from the **round photo at the top-left of Home**, or **👤 menu → My 
 | **Bike number** | Optional |
 | **Base Name** | Pick from a searchable list; the **Base Code** fills in by itself. The list is the **Bases** tab of the Sheet (BaseCode, BaseName): edit it to add, rename or remove bases. |
 | **T-shirt size** | S, M, L, XL, XXL or 2XL |
+| **Blood group** | A+, A−, B+, B−, AB+, AB−, O+ or O−. Pick it from the list; the first choice, **Not set**, clears it. Optional. An admin can also set it (Admin Panel → Users → Profile). Line managers with the *Can see Profile & Calendar of own team* right see it read only. Needs the newest `Code.gs` |
 | **Designation** | Sales Officer, Territory Sales Officer, Zonal Manager, Area Manager, Regional Sales Manager, Divisional Sales Manager, Sales Manager, Sales Admin or Sales Operation. **Only an admin can set it** (Admin Panel → Users → Profile); you see yours read-only. It appears as *Desig* in the night hold report. |
 | **Laptop model** | **Managers only** |
 

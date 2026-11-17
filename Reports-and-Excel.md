@@ -9,6 +9,8 @@
 | **Admins** | Admin Panel → **📊 Report** | **Everyone** |
 | **Salary sheet** | The **💰 Salary sheet** card on the same screens | One row per person for a pay period (same people as above) |
 
+The same reports can be read in a browser on the project website, with the Excel files too: see [[Website Dashboard]].
+
 The server decides whose data you may have; nobody can get a report for someone outside their own line. The file layout is the same for all three.
 
 ---

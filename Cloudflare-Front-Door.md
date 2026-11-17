@@ -26,6 +26,8 @@ In the worker: **Settings → Variables and Secrets → Add**. Choose the type *
 | `APPS_SCRIPT_URL` | The web app address ending in `/exec` |
 | `APP_KEY` | A long random string (30+ letters and numbers). Keep a copy somewhere safe |
 
+The website dashboard ([[Website Dashboard]]) calls the same Worker from a browser. The Worker answers a browser only when it comes from a website named in `ALLOWED_ORIGINS` at the top of `worker.js` (`https://rafikuddin.github.io`) and refuses a browser on any other website. The phone app sends no `Origin`, so it is never affected. If your site has another address, add it there.
+
 No KV storage is needed. (The free plan allows only 1,000 KV writes a day, which a whole company would use up.)
 
 ## 3. Point the app at the worker

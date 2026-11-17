@@ -6,6 +6,8 @@ Find your problem in the table. Still stuck? Ask your admin.
 
 | Problem | Fix |
 |---|---|
+| **The website says "Could not reach the server" but the app works** | The Cloudflare Worker still has the old code. Paste the newest `worker.js` (it allows the project website). More in [[Website Dashboard]] |
+| **"Sign-in on the website is switched off"** | An admin set the Script Property `WEB_LOGIN` to `off`. Delete it to switch the website on again |
 | **"Network or server error"** | Check the phone's internet and that `Config.SCRIPT_URL` is right (the worker address, or the latest `/exec` URL). If you use the Cloudflare Worker, see **Not allowed** below |
 | **"Not allowed."** | The script has `APP_KEY` set but the request did not come through the worker. Check the app calls the worker address, that the worker's `APP_KEY` secret equals the Script Property exactly, or delete the Script Property. See [[Cloudflare Front Door]] |
 | **"Many people are asking for codes right now"** | The app-wide limit of 20 reset codes an hour was reached. Try again later, or ask an admin to reset the password |
@@ -40,6 +42,7 @@ Find your problem in the table. Still stuck? Ask your admin.
 | **A driver's meter can never be read** | Admin Panel → Entry → 🚗 Car meter check → turn the **number check OFF**: the picture is still required but any picture is enough. Or tell the driver to photograph the km counter alone, close and sharp |
 | **Admin Panel isn't in the 👤 menu** | The person's **Role** cell must say `admin`; then refresh Home once |
 | **App behaves the old way after editing `Code.gs`** | Deploy a **New version** |
+| **Actions shows two website entries ("pages build and deployment" and "pages-build-deployment") and the website never starts after Build APK** | The one with hyphens is GitHub's old publisher: it keeps running while **Settings → Pages → Source** is *Deploy from a branch*. Set **Source** to **GitHub Actions**, then **Actions → pages build and deployment → Run workflow** once; that run also removes the old entry. Build APK starts the website only if the file is named `pages.yml` or `Pages.yml` under `.github/workflows` and the newest `build.yml` is pasted (its summary says *Website publish started* or *Could not start*) |
 | **Admin Panel says ⚠ "The server runs an OLDER Code.gs" or "did not say which Code.gs it runs"** | The live script is older than the app. Paste the newest `Code.gs` over the old one in Apps Script, then **Deploy → Manage deployments → ✏️ → Version: New version → Deploy** (see [[Updating the App]], part B). Open the 📲 App tab again: the line turns green |
 | **Nothing is written to the Sheet** | The script must be bound to the Sheet or `SHEET_ID` set; run `setup` once |
 | **Someone forgot their password** | Admin Panel → Users → **Reset password** (also lifts a lockout) |

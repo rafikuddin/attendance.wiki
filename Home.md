@@ -12,7 +12,7 @@ Welcome! This wiki explains **how to use, run and maintain** the SAM BOND attend
 
 | I am… | Start here |
 |---|---|
-| 👤 **A staff member** | [[Getting Started]] → [[Attendance]] → [[Leave]] → [[Night Hold]] → [[Orders]] |
+| 👤 **A staff member** | [[Getting Started]] → [[Attendance]] → [[Leave]] → [[Night Hold]] → [[Orders]] → [[Website Dashboard]] (reports in a browser) |
 | 👥 **A manager** | [[Manager Guide]] |
 | 🛡 **An admin** | [[Admin Guide]] → [[Reports and Excel]] → [[Updating the App]] |
 | 🧰 **Setting the project up** | [[Setup Guide]] → [[Configuration]] |

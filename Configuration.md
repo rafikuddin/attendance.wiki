@@ -87,6 +87,7 @@ Never put these values in the app, GitHub, the README or this wiki.
 | `SHEET_ID` | The Sheet's ID, kept out of the code. After setting it, blank the constant at the top of `Code.gs` |
 | `MAKE_ADMIN_USER` | The Employee ID that `makeAdmin()` turns into an admin. Needed once |
 | `APP_KEY` | The secret key shared with the Cloudflare Worker. When set, the script refuses any request without it. Set it **last** |
+| `WEB_LOGIN` | Set to `off` to stop sign-in on the website at once (open website sign-ins stop too). The phones are not affected. Delete it to switch the website back on. See [[Website Dashboard]] |
 | `RELEASE_CERT_SHA256` | The SHA-256 fingerprint of your release signing certificate. When set, publishing an APK signed with another key is refused. The Executions log shows the fingerprint of the first APK you publish |
 | `TOKEN_SECRET` | Created by the script itself. Never change it by hand |
 | `NIGHT_OPEN`, `NIGHT_CLOSE`, `LEAVE_QUOTA`, `MENU_LAYOUT`, `APP_UPDATE` | Written by the Admin Panel. Do not edit by hand |
@@ -97,6 +98,7 @@ Never put these values in the app, GitHub, the README or this wiki.
 |---|---|---|
 | Password hashing rounds | `PBKDF2_ITERATIONS` | 150,000 |
 | Admin password proof lifetime | `ELEV_MINUTES` | 15 minutes |
+| Website sign-in length (reports only, never renewed) | `WEB_SESSION_HOURS` | 6 hours |
 | Reset codes for the whole app per hour | `RESET_MAX_REQUESTS_ALL_PER_HOUR` | 20 |
 | Lock-out e-mails per hour | `LOCKOUT_MAILS_PER_HOUR` | 10 |
 
