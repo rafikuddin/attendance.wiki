@@ -6,7 +6,7 @@ Find your problem in the table. Still stuck? Ask your admin.
 
 | Problem | Fix |
 |---|---|
-| **The website says "Could not reach the server" but the app works** | The Cloudflare Worker still has the old code. Paste the newest `worker.js` (it allows the project website). More in [[Website Dashboard]] |
+| **The website says "The server answered, but it does not let this website read the answer yet"** | The Cloudflare Worker still has the old code. Paste the newest `worker.js` (Edit code → Deploy); it allows the project website. More in [[Website Dashboard]] |
 | **"Sign-in on the website is switched off"** | An admin set the Script Property `WEB_LOGIN` to `off`. Delete it to switch the website on again |
 | **"Network or server error"** | Check the phone's internet and that `Config.SCRIPT_URL` is right (the worker address, or the latest `/exec` URL). If you use the Cloudflare Worker, see **Not allowed** below |
 | **"Not allowed."** | The script has `APP_KEY` set but the request did not come through the worker. Check the app calls the worker address, that the worker's `APP_KEY` secret equals the Script Property exactly, or delete the Script Property. See [[Cloudflare Front Door]] |
