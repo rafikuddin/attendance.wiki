@@ -134,6 +134,10 @@ Publish a new app version for everyone. Details on [[Updating the App]].
 
 ---
 
+## 🌐 Admin Panel in a browser
+
+Admins can also do the everyday office work from a computer or phone browser: sign in at **https://rafikuddin.github.io/attendance/dashboard/** and open the **Admin** group in the side menu. It has **Users** (add, active / inactive, password reset, face reset, menu access and extra rights), **Sign-up requests**, **Holidays**, **Notices** (no SMS) and **Settings** (night hours, live check, meter check, leave days). Every change asks for **your own password** again and is written to the **WebAdminLog** sheet. App updates, downloads, targets, orders, SMS, e-mail, surveys and profile edits stay in the app. To switch just this part off, set the Script Property `WEB_ADMIN` = `off`. Details: [[Website Dashboard]].
+
 ## Admin checklist
 
 - [ ] Run `securityCheck` in Apps Script now and then (flags easy passwords and Manager loops).

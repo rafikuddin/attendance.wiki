@@ -88,6 +88,7 @@ Never put these values in the app, GitHub, the README or this wiki.
 | `MAKE_ADMIN_USER` | The Employee ID that `makeAdmin()` turns into an admin. Needed once |
 | `APP_KEY` | The secret key shared with the Cloudflare Worker. When set, the script refuses any request without it. Set it **last** |
 | `WEB_LOGIN` | Set to `off` to stop sign-in on the website at once (open website sign-ins stop too). The phones are not affected. Delete it to switch the website back on. See [[Website Dashboard]] |
+| `WEB_ADMIN` | Set to `off` to switch off only the Admin menu on the website (the server refuses admin actions from the website at once). Reports on the website and the app are not affected. Delete it to bring the menu back. See [[Website Dashboard]] |
 | `RELEASE_CERT_SHA256` | The SHA-256 fingerprint of your release signing certificate. When set, publishing an APK signed with another key is refused. The Executions log shows the fingerprint of the first APK you publish |
 | `TOKEN_SECRET` | Created by the script itself. Never change it by hand |
 | `NIGHT_OPEN`, `NIGHT_CLOSE`, `LEAVE_QUOTA`, `MENU_LAYOUT`, `APP_UPDATE` | Written by the Admin Panel. Do not edit by hand |
