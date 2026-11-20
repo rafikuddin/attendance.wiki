@@ -8,6 +8,8 @@ Find your problem in the table. Still stuck? Ask your admin.
 |---|---|
 | **The website says "The server answered, but it does not let this website read the answer yet"** | The Cloudflare Worker still has the old code. Paste the newest `worker.js` (Edit code → Deploy); it allows the project website. More in [[Website Dashboard]] |
 | **An admin sees no Admin menu on the website** | Only an admin whose *Admin Panel* menu is not locked sees it; `Code.gs` `2026-11-18.01` or newer must be deployed as a **New version**; and `WEB_ADMIN` must not be `off`. Sign out and in again |
+| **Pressing a day on the website shows "The website cannot do this" or nothing about the place** | The new `Code.gs` (`2026-11-19.01`) is not live yet: paste it into Apps Script and deploy it as a **New version**. For a manager the message *needs the right "view team profiles and calendars"* means an admin must tick that right (Admin Panel → Users → Menu access → Extra rights) |
+| **The website says "Attendance is switched off for your account"** | An admin unticked *Attendance* for this person (Admin Panel → Users → Menu access). Tick it again to bring *My report* back on the website (and the attendance menu in the app) |
 | **"The Admin Panel on the website is switched off"** | An admin set the Script Property `WEB_ADMIN` to `off`. Delete it to bring the menu back |
 | **"Sign-in on the website is switched off"** | An admin set the Script Property `WEB_LOGIN` to `off`. Delete it to switch the website on again |
 | **"Network or server error"** | Check the phone's internet and that `Config.SCRIPT_URL` is right (the worker address, or the latest `/exec` URL). If you use the Cloudflare Worker, see **Not allowed** below |

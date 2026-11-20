@@ -4,7 +4,7 @@ Sign in to your reports **in a browser**, on a phone or a computer: **https://ra
 
 It uses the **same Employee ID and password** as the app. For most people it is **reports only**: you can look at reports and download the Excel files. An **admin** (whose *Admin Panel* menu is not locked) also gets an **Admin** menu to manage the office from the browser (see *The Admin menu* below).
 
-The page uses a dark *glass* look with an orange accent. On a computer the menu is on the left; **on a phone press the ☰ button** (top left) to open it. The sun / moon button switches the background between dark and light, **Refresh** loads the report again, and the last round button (an arrow leaving a door) signs you out.
+The page has a light look: a mint-to-cream background, a dark-green menu and banner, white cards and pastel number tiles. If your phone is set to dark, the page is deep green instead. On a computer the menu is on the left; **on a phone press the ☰ button** (top left) to open it. The sun / moon button switches between light and dark, **Refresh** loads the report again, and the last round button (an arrow leaving a door) signs you out.
 
 ## Who sees what
 
@@ -22,15 +22,16 @@ A person whose **My Reports** menu is locked (*Admin Panel → Users → Menu ac
 
 1. Open the address above (or the **Sign in** button on the project website).
 2. Type your **Employee ID** and **password**, then **Sign in**. Press the eye button to check what you typed.
-3. Pick **My report**, **My team** or **Everyone** in the menu, and a **period**: *This pay period* (26th → 25th), *Last pay period* or *Choose dates…* (up to 366 days; days that have not happened yet are not counted). Press **Show** after choosing dates.
+3. Pick **My report**, **My team** or **Everyone** in the menu, and a **period**. The page opens on **Today** (the office day, Dhaka time: the numbers, the *Today* strip and the people table for this one day; no bar chart, because one day is one bar). Other choices: *This pay period* (26th → 25th), *Last pay period* or *Choose dates…* (up to 366 days; days that have not happened yet are not counted). Press **Show** after choosing dates.
 4. Read the page from the top:
    - **Today** (teams): how many are in, late, on leave, not in yet or absent, and a list of who is not in.
    - **Numbers**: tiles for present, late (inside present), leave, absent, day off, night holds, driver km, pending. A ring shows the share (the big *Present* tile also shows the on-time part in its inner ring). For a team the tiles count *person-days*: one person on one day is one day. **Press a tile** to see what is behind the number: for a team, the people (most first, with their count; *Day off* lists the days), for one person the dates with the check-in time. A tile showing 0 has nothing behind it and is not pressable. Press a name for that person's calendar; *Back* returns to the list.
-   - **Day by day** (teams): one bar for each day: green on time, amber late, blue leave, red absent (each is also named in the legend and in the table). Point at a bar to read that day. **Press a bar** (or press *Enter* after choosing a day with the arrow keys, or the *Show who* button under the chart) to open the day: who was on time, late, on leave, absent or not in yet, with check-in times; *Previous day* / *Next day* move along. The *Today* strip opens today the same way. *Show these numbers as a table* gives the same numbers as text.
+   - **Day by day** (teams): one pill-shaped bar for each day on a light track: green on time, amber late, blue leave, red absent (each is also named in the legend and in the table). Point at a bar to read that day: it stays at full strength, the other days fade a little, and a dark pill above it says how many were in. The **Present** card also has a **Counted days** bar (the share of on time, late, leave, absent and not in yet) and a line over the days. **Press a bar** (or press *Enter* after choosing a day with the arrow keys, or the *Show who* button under the chart) to open the day: who was on time, late, on leave, absent or not in yet, with check-in times; *Previous day* / *Next day* move along. The *Today* strip opens today the same way. *Show these numbers as a table* gives the same numbers as text.
    - **People** (teams): a table you can sort (press a column title) and search (name, Employee ID, job or manager). Press a name to open that person's **calendar**.
-   - **Calendar**: one box for each day with the letters used in the app: **In**, **Late**, **Abs**, **Off**, **Pend**, and **CL / SL / EL / PL** for the leave types. When 80 people or fewer are on the page, the check-in time is shown in the box.
+   - **Calendar**: one box for each day with the letters used in the app: **In**, **Late**, **Abs**, **Off**, **Pend**, and **CL / SL / EL / PL** for the leave types. When 80 people or fewer are on the page, the check-in time is shown in the box. **Press a day** to see more under the calendar: the check-in time (and *Late* with the late reason), the **place** (address and position) with an **Open in Google Maps** link (it opens in a new tab), the face-check result (only when you look at somebody else's day) and, for a driver, the car-meter numbers. A day with a **night hold** has a small **moon** and also shows the night hold: time, hotel, area, place and its own map link. The **Night holds** chip above the calendar lists every night hold of the period. Days without a check-in (absent, day off, leave) just say so. No photo is shown on the website. You see your own days; an admin sees anybody; a line manager sees the people below them only with the *view team profiles and calendars* right (Admin Panel → Users → Menu access → Extra rights), the same rule as in the app.
 5. **Excel files** at the bottom: *Attendance sheet*, *Salary sheet* and *Night holds*, for the people and the dates on the page. They are the same files as in the app.
-6. When you finish, press **Sign out**. Always do this on a shared computer.
+6. **If your Attendance is switched off** (an admin unticked *Attendance* in Menu access), the site shows no *My report* for you, only a message. A manager still sees *My team* (without their own row); an admin still sees *Everyone*. The phone app is not changed. An admin can bring it back by ticking *Attendance* again.
+7. When you finish, press **Sign out**. Always do this on a shared computer.
 
 ## The Admin menu (admins only)
 
@@ -64,7 +65,7 @@ Check in, ask for leave, change a profile or a password, or anything else in the
 
 ## For the admin: switching it on (one time)
 
-1. **Code.gs** (`2026-11-18.01` or newer; `2026-11-17.01` is enough for reports only): paste it into Apps Script, then **Deploy → Manage deployments → ✏️ → Version: New version → Deploy**.
+1. **Code.gs** (`2026-11-19.02` or newer when an admin's *Attendance off* must also close *My report* on the site; `2026-11-19.01` for *where and when* on a pressed day; `2026-11-18.01` for the Admin menu; `2026-11-17.01` is enough for reports only): paste it into Apps Script, then **Deploy → Manage deployments → ✏️ → Version: New version → Deploy**.
 2. **worker.js**: paste it into the Cloudflare Worker (**Edit code → Deploy**). Keep the two secrets (`APPS_SCRIPT_URL`, `APP_KEY`). The new `worker.js` lets browsers on the project website (`https://rafikuddin.github.io`) talk to the Worker, and refuses browsers on any other website. The phone app is not affected. See [[Cloudflare Front Door]].
 3. **Website files**: upload the new `update.zip` (it contains `docs/dashboard/` and the new `docs/index.html`), wait for **Build APK**, and let **pages build and deployment** publish the site.
 
@@ -83,7 +84,7 @@ In Apps Script: **Project Settings → Script Properties → Add** `WEB_LOGIN` =
 - The page holds **no secret**. The only address in it is the Worker's, which is already inside every APK.
 - The sign-in is a **website-only token**: it can ask for reports and, for an admin, the Admin menu actions only; it lasts at most 6 hours, is never renewed and is ended by *Sign out*. Every admin change asks for the admin's own password again and is written to the **WebAdminLog** sheet.
 - The same **5 wrong passwords → 15 minute pause** rule as the app counts website tries too.
-- Nothing from your reports is saved in the browser. The sign-in token lives in the tab (`sessionStorage`) and is deleted at *Sign out*. No cookies, no tracking, no outside scripts or fonts (the Inter font files are part of the site).
+- Nothing from your reports is saved in the browser. The sign-in token lives in the tab (`sessionStorage`) and is deleted at *Sign out*. No cookies, no tracking, no outside scripts or fonts (the Inter and Lora Italic font files are part of the site).
 - Everything from the server is shown as plain text, never as web-page code. The page's Content-Security-Policy allows only the website's own files and the Worker.
 - The page asks search engines not to list it (`noindex`).
 
