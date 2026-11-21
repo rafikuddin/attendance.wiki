@@ -22,6 +22,7 @@ Open **Team** (bottom bar — managers only).
 - Tap a sub-manager to see just their team's requests.
 - Tap **⏳ Pending** to go through the requests that are waiting. Tap **✅ Approved** or **❌ Rejected** to see who decided and when (**Approved by <name> · date**, or Rejected by).
 - On a request tap **📎 View leave application** to see the picture, then **Approve** or **Reject**.
+- **In a browser:** the website has a **Leave applications** menu for managers with the same list, **Approve** / **Reject** and a **Review** window with the balance and the picture. See [[Website Dashboard]].
 
 | Rule | Detail |
 |---|---|

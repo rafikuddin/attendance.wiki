@@ -14,7 +14,7 @@
 > [!IMPORTANT]
 > **Both the reason and the picture are required.** The server refuses a request without them, not just the app.
 
-The picture is shrunk on your phone and stored privately. You, your manager and every supervisor above you can open it from the request (**📎 View leave application**).
+The picture is shrunk on your phone and stored privately. You, your manager and every supervisor above you can open it from the request (**📎 View leave application**). A manager can also decide on it in a browser, in the website's **Leave applications** menu ([[Website Dashboard]]).
 
 ## Yearly balance
 

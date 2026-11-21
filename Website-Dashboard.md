@@ -2,7 +2,7 @@
 
 Sign in to your reports **in a browser**, on a phone or a computer: **https://rafikuddin.github.io/attendance/dashboard/** (also the **Sign in** button at the top of the project website).
 
-It uses the **same Employee ID and password** as the app. For most people it is **reports only**: you can look at reports and download the Excel files. An **admin** (whose *Admin Panel* menu is not locked) also gets an **Admin** menu to manage the office from the browser (see *The Admin menu* below).
+It uses the **same Employee ID and password** as the app. For most people it is **reports only**: you can look at reports and download the Excel files. A **line manager** also gets a **Leave applications** menu to approve or reject the leave of the people below them (see *The Leave applications menu* below). An **admin** (whose *Admin Panel* menu is not locked) also gets an **Admin** menu to manage the office from the browser (see *The Admin menu* below).
 
 The page has a light look: a mint-to-cream background, a dark-green menu and banner, white cards and pastel number tiles. If your phone is set to dark, the page is deep green instead. On a computer the menu is on the left; **on a phone press the ☰ button** (top left) to open it. The sun / moon button switches between light and dark, **Refresh** loads the report again, and the last round button (an arrow leaving a door) signs you out.
 
@@ -13,7 +13,7 @@ The server decides, exactly as in the app.
 | Who | Tabs | What they see |
 |---|---|---|
 | **Everyone** | **My report** | Their own days |
-| **Managers** | **My report**, **My team** | Their own days, and everybody below them |
+| **Managers** | **My report**, **My team**, and **Leave applications** (under *Team*) | Their own days, everybody below them, and the leave applications of everybody below them |
 | **Admins** | **My report**, **My team**, **Everyone** | The whole company (the page opens on *Everyone*) |
 
 A person whose **My Reports** menu is locked (*Admin Panel → Users → Menu access*) gets in but sees *Reports are switched off for your account*. Locked menus apply on the website too.
@@ -32,6 +32,17 @@ A person whose **My Reports** menu is locked (*Admin Panel → Users → Menu ac
 5. **Excel files** at the bottom: *Attendance sheet*, *Salary sheet* and *Night holds*, for the people and the dates on the page. They are the same files as in the app.
 6. **If your Attendance is switched off** (an admin unticked *Attendance* in Menu access), the site shows no *My report* for you, only a message. A manager still sees *My team* (without their own row); an admin still sees *Everyone*. The phone app is not changed. An admin can bring it back by ticking *Attendance* again.
 7. When you finish, press **Sign out**. Always do this on a shared computer.
+
+## The Leave applications menu (line managers)
+
+A manager (anybody who has people below them) sees **Leave applications** under **Team** in the menu, with a small orange number: how many applications wait for a decision. It is the website version of the leave list in the app's Team screen. If an admin locked your **Team** menu (*Menu access*), the item is gone.
+
+1. **Open it.** The page lists the leave applications of **everybody below you, at every level**. Three buttons at the top show the numbers: **Pending** (always all of them, whatever year they are for), **Approved** and **Rejected** (for the chosen **Year**, which appears when you look at those two). The search box finds a name, an Employee ID or a leave type.
+2. **Read a card.** Name and ID, the status, the leave type, the dates (and the number of days), the reason, a small bar with that person's balance for the type (*13 of 14 days left after this one*: a pending application already counts as used) and, in amber, a warning when team mates are also off on those days. The application that starts first is on top.
+3. **Approve or Reject.** Press the button, then **Yes, approve** (or **Yes, reject**) to confirm, or **Cancel**. The card moves to the other list and the numbers change at once. The person sees the result in the app. If somebody else decided the same application a moment before you, the page says *already decided* and shows the newest list; nothing is overwritten.
+4. **Review.** Press **Review** (or the name) to open a window with everything: leave type, dates, when it was applied, the full reason, the balance (*Used*, *Pending*, *Left*, *Yearly days*), who else is off on those days, and for a decided one *Approved by … · date*. **Previous** and **Next** go through the list you were looking at, so you can review them one after the other. **Show the picture** brings the picture of the leave application (only when you press it; press the picture to zoom). The picture is not saved on your device and is forgotten when the window closes. Pending ones have **Approve** and **Reject** at the bottom of the window too.
+
+The same rules as in the app: only somebody **above** the person can decide, never for yourself, and nobody outside your team. The decision is written to the *Leaves* sheet (**DecidedBy** and **DecidedOn**), like in the app. No password is asked, like in the app. Needs `Code.gs` `2026-11-21.01`.
 
 ## The Admin menu (admins only)
 
@@ -53,7 +64,7 @@ An admin sees an **Admin** group under the report tabs. Nobody else does: the se
 
 ## What it cannot do
 
-Check in, ask for leave, change a profile or a password, or anything else in the app. The server refuses every request from the website that is not a report or, for an admin, one of the Admin menu actions above. A person who must **choose a new password** (a new account, or a weak password) has to open the **app first**; the website will not sign them in until they have done that.
+Check in, ask for leave, change a profile or a password, or anything else in the app. The server refuses every request from the website that is not a report, the leave applications of a line manager's own team, or, for an admin, one of the Admin menu actions above. A person who must **choose a new password** (a new account, or a weak password) has to open the **app first**; the website will not sign them in until they have done that.
 
 ## How long you stay signed in
 
@@ -65,7 +76,7 @@ Check in, ask for leave, change a profile or a password, or anything else in the
 
 ## For the admin: switching it on (one time)
 
-1. **Code.gs** (`2026-11-19.02` or newer when an admin's *Attendance off* must also close *My report* on the site; `2026-11-19.01` for *where and when* on a pressed day; `2026-11-18.01` for the Admin menu; `2026-11-17.01` is enough for reports only): paste it into Apps Script, then **Deploy → Manage deployments → ✏️ → Version: New version → Deploy**.
+1. **Code.gs** (`2026-11-21.01` or newer for the Leave applications menu; `2026-11-19.02` or newer when an admin's *Attendance off* must also close *My report* on the site; `2026-11-19.01` for *where and when* on a pressed day; `2026-11-18.01` for the Admin menu; `2026-11-17.01` is enough for reports only): paste it into Apps Script, then **Deploy → Manage deployments → ✏️ → Version: New version → Deploy**.
 2. **worker.js**: paste it into the Cloudflare Worker (**Edit code → Deploy**). Keep the two secrets (`APPS_SCRIPT_URL`, `APP_KEY`). The new `worker.js` lets browsers on the project website (`https://rafikuddin.github.io`) talk to the Worker, and refuses browsers on any other website. The phone app is not affected. See [[Cloudflare Front Door]].
 3. **Website files**: upload the new `update.zip` (it contains `docs/dashboard/` and the new `docs/index.html`), wait for **Build APK**, and let **pages build and deployment** publish the site.
 
