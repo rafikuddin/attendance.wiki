@@ -97,5 +97,8 @@ Not there? Ask your admin to tick the right for you.
 ## 🙂 Face check notes
 When a person's selfie does not match their usual face, their row on **Team** shows ⚠️ *Face does NOT match the usual face* (with a score), and their **Calendar** shows the score for every day. This is only a flag: the attendance counts. Look at the selfie yourself, and talk to the person if it looks like somebody else.
 
+## 📦 SKU values of your team
+If an admin gave you SKUs (*Admin Panel → SKU*), everybody **below you** sees them in a pop-up between **1 and 2 PM** after marking attendance and enters one value for each SKU, with their live location. You do not fill it yourself unless a manager above you has SKUs. See what your team sent in the website's **SKU report** (under *SKU* in the menu): the total of each SKU, each person's values and place, who has not sent yet today, and an **Excel** button. An admin can also see it in *Admin Panel → SKU → See what people sent* and in the *SkuEntries* sheet. See [[Website Dashboard]].
+
 ## 📝 Late reasons
 On the **Team** screen, a person who is *Late* shows **📝 Late reason: …** (or *No late reason yet*). In their **Calendar** (Team members) the late day also shows the reason.

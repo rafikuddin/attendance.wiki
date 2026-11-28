@@ -2,7 +2,7 @@
 
 An **admin** is any user whose **Role** cell in the **Users** sheet says `admin`. Admins see **Admin Panel** in the 👤 menu on Home. The tab bar scrolls sideways:
 
-**👥 Users · 📢 Notices · 🎉 Holiday · 📝 Entry · 📊 Report · 🎯 Targets · 📱 SMS · 🌴 Leave · 🗂 Menu · 📲 App**
+**👥 Users · 📢 Notices · 🎉 Holiday · 📝 Entry · 📊 Report · 🎯 Targets · 📱 SMS · 🌴 Leave · 📦 SKU · 🗂 Menu · 📲 App**
 
 > [!NOTE]
 > Admin rights are checked **on the server for every request**. Remove `admin` from the Role cell and it takes effect at once.
@@ -42,6 +42,15 @@ Post a **title + message** to everyone. (Managers can also post a notice for the
 ## 🎉 Holiday
 
 Pick a **date** and a **name**. That day behaves like Friday for everyone: nobody is absent, the Team view shows *Off*, Calendar and Home show the holiday name. Remove it and it counts as a normal working day again.
+
+## 📦 SKU
+
+Controls the **1–2 PM pop-up** (see [[Attendance]]). Three things on this tab:
+1. **Add a SKU**: type a name (for example *Milk 500g*) and press *Add SKU*. Names cannot repeat. Remove one with **✕**: it disappears from every team leader's list; what people already sent stays in the sheet with its name.
+2. **TEAM LEADERS**: every person who has people below them is listed with the SKUs they have now. **Tap one**, tick the SKUs (any number) and *Save*. Everybody below that team leader gets exactly those SKUs in the pop-up; if you tick none, that team gets no pop-up. A person gets the SKUs of the **nearest** team leader above them who has any, so a team leader's own manager can also have SKUs and the people without a SKU team leader in between use his.
+3. **👁 See what people sent**: for today (or *Other day*) each person's time, the value of every SKU and the place (address and coordinates) it was sent from. The same data is in the **SkuEntries** sheet, one row for each SKU of each person each day, so you can sum it with a pivot table.
+
+Only admins can change this, and only in the app (the website's Admin menu does not have it). To **read** what people sent, open the website's **SKU report** (everybody or your own team, with an **Excel** button; see [[Website Dashboard]]). New team leaders and new SKUs work at once; phones need nothing but the new app version.
 
 ## 📝 Entry
 

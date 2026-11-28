@@ -46,6 +46,13 @@ Ask an admin to open **manual entry** for that date — see [[Admin Guide]]. You
 
 Related: [[Leave]] · [[Night Hold]] · [[Troubleshooting]]
 
+## 📦 SKU values (1–2 PM)
+On a working day, between **1:00 PM and 2:00 PM**, after you have **marked attendance**, a pop-up asks for the **value of every SKU** your team leader has (the admin chooses them in *Admin Panel → SKU*). Type a number for each box (**0** if none) and tap **Submit**.
+- **It is required.** There is no Cancel and Back does nothing. It goes away by itself at **2:00 PM** (it shows the time left). It comes back on Home / Attendance until you have sent it.
+- **Your location is saved with it.** The phone finds your live GPS position when you tap Submit. **Without a location nothing is sent**: you see *Turn on GPS* with a **GPS settings** button; turn Location on and tap **Retry**. A fake / mock GPS is refused.
+- **Once a day.** After it is sent the pop-up does not come again that day. Friday, holidays, and days without attendance have no pop-up.
+- If your team leader has no SKUs the pop-up never shows for you.
+
 ## 📝 Late reason
 If your attendance is marked **⏰ Late Present**, a pop-up asks **why you were late** straight after you submit. **You must write the reason** (3–200 characters): the pop-up cannot be closed without it, and it comes back until you do. After that a line **📝 Add late reason** appears under *Today's status* (Home and the Attendance screen). Tap it, write why you were late (3–200 characters) and press OK. You can change the text the same day. Your line manager sees it on your card in **Team**, and managers and admins see it on that day in your **Calendar**. It is kept on the *LateReasons* tab of the Google Sheet.
 

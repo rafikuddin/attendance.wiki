@@ -19,7 +19,7 @@ One-time setup for a new installation. You need a Google account, a GitHub accou
 | **Users** | `Username · Password · Name · Manager · TokenEpoch · Role · MustChange · AppVersion · AppCode · LastSeen` |
 | **Attendance** | Filled as staff check in |
 | **Leaves** | Filled as staff apply; **Status** is set by a manager in the app |
-| **NightHold**, **Notices**, **Holidays**, **Profiles**, **ManualEntry** | Created automatically on first use |
+| **NightHold**, **Notices**, **Holidays**, **Profiles**, **ManualEntry**, **Skus**, **SkuTeams**, **SkuEntries** | Created automatically on first use |
 
 5. Add your staff to **Users**. **Manager** = another user's username (blank if none) — this builds the hierarchy. You may type a plain password for a new person; it is replaced by a secure hash on first sign-in, and they must choose a new one.
    - Leave **TokenEpoch**, **MustChange** and columns **H–J** alone — the script manages them.

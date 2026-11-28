@@ -11,6 +11,7 @@ Most settings are constants at the top of **`Code.gs`**. Some are changed from t
 |---|---|---|
 | Timezone | `TZ` | `Asia/Dhaka` |
 | Late cutoff | `LATE_HOUR`, `LATE_GRACE_MINUTES` | `9` and `10` (late from 9:10 AM) |
+| SKU pop-up hours | `SKU_OPEN_HOUR`, `SKU_CLOSE_HOUR` (the app also checks 1–2 PM in `SkuPrompt.kt`) | `13` and `14` (1 PM to 2 PM) |
 | Absent cutoff | `ABSENT_AFTER_HOUR` | `18` (6:00 PM) |
 | Pay period | `PERIOD_START_DAY` / `PERIOD_END_DAY` | 26 → 25 |
 | Weekly off | `isFridayDate` | Friday |
