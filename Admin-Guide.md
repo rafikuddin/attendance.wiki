@@ -45,12 +45,13 @@ Pick a **date** and a **name**. That day behaves like Friday for everyone: nobod
 
 ## 📦 SKU
 
-Controls the **1–2 PM pop-up** (see [[Attendance]]). Three things on this tab:
+Controls the **mid day sales update pop-up** (see [[Attendance]]). Four things on this tab:
+0. **⏰ Submit time**: the hours people may send it (*From* and *Until*, whole hours, the same day; the closing hour must be later than the opening hour; until midnight is allowed). It starts at **1:00 PM to 2:00 PM**. Phones follow a new time within half an hour, or when the app is opened again. On the website it is under **Manage SKUs** and asks for your own password.
 1. **Add a SKU**: type a name (for example *Milk 500g*) and press *Add SKU*. Names cannot repeat. Remove one with **✕**: it disappears from every team leader's list; what people already sent stays in the sheet with its name.
 2. **TEAM LEADERS**: every person who has people below them is listed with the SKUs they have now. **Tap one**, tick the SKUs (any number) and *Save*. Everybody below that team leader gets exactly those SKUs in the pop-up; if you tick none, that team gets no pop-up. A person gets the SKUs of the **nearest** team leader above them who has any, so a team leader's own manager can also have SKUs and the people without a SKU team leader in between use his.
 3. **👁 See what people sent**: for today (or *Other day*) each person's time, the value of every SKU and the place (address and coordinates) it was sent from. The same data is in the **SkuEntries** sheet, one row for each SKU of each person each day, so you can sum it with a pivot table.
 
-Only admins can change this: in the app, or in a browser on the website's **SKU** page under **Manage SKUs** (the same three things; every change there asks for your own password and is written to the **WebAdminLog** sheet; see [[Website Dashboard]]). To **read** what people sent, open the website's **SKU report** (everybody or your own team, with an **Excel** button; see [[Website Dashboard]]). New team leaders and new SKUs work at once; phones need nothing but the new app version.
+Only admins can change this: in the app, or in a browser on the website's **SKU** page under **Manage SKUs** (the same three things; every change there asks for your own password and is written to the **WebAdminLog** sheet; see [[Website Dashboard]]). To **read** what people sent, open the website's **Mid day sales update** (everybody or your own team, with an **Excel** button; see [[Website Dashboard]]). New team leaders and new SKUs work at once; phones need nothing but the new app version.
 
 ## 📝 Entry
 

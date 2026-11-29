@@ -37,16 +37,17 @@ Find your problem in the table. Still stuck? Ask your admin.
 | **Take photo does nothing** | Allow the Camera permission (Settings → Apps), or use *Choose picture* |
 | **No reminders** | Check 👤 menu → *Attendance reminders*, allow notifications, set the app's battery to *Unrestricted*. They are checked about every 30 minutes |
 
-## The SKU pop-up (1–2 PM)
+## The SKU pop-up (the mid day sales update)
 
 | Problem | Fix |
 |---|---|
-| **The pop-up does not show** | It shows only on a working day, between 1:00 and 2:00 PM, after your attendance, when your team leader has SKUs and you have not sent them yet. Check with your admin (*Admin Panel → SKU*) and open Home once. The phone needs the newest app version and the admin needs the newest `Code.gs` deployed as **New version** |
+| **The pop-up does not show** | It shows only on a working day, in the submit time (1:00 to 2:00 PM unless your admin changed it: *Admin Panel → SKU → Submit time*), after your attendance, when your team leader has SKUs and you have not sent them yet. Check with your admin (*Admin Panel → SKU*) and open Home once. The phone needs the newest app version and the admin needs the newest `Code.gs` deployed as **New version** |
 | **"Turn on GPS" and it will not send** | The values are never sent without your live location. Turn Location on (the **GPS settings** button opens it), allow Location for the app, move near a window and tap **Retry**. Turn off any fake-GPS app |
 | **"Allow Location for this app"** | Tap Submit, answer *Allow*, then tap Submit again. If you chose *Don't ask again*, allow Location in Android **Settings → Apps → SAM BOND → Permissions** |
-| **"The SKU time is over"** | The window closed at 2:00 PM. Nothing was saved. Tell your admin if it happens every day (the phone's slow GPS or network) |
+| **"The SKU time is over"** | The submit time was over. Nothing was saved. Tell your admin if it happens every day (the phone's slow GPS or network) |
+| **The submit time on the website says it is not saved** | *The closing hour must be later than the opening hour*: choose a later "Until" (until midnight is allowed). It needs `Code.gs` `2026-11-29.01` or newer deployed as a **New version**, and asks for **your own** password. A phone with an old app keeps asking only between 1 and 2 PM: install the new build |
 | **An admin sees no Manage SKUs on the website** | It needs `Code.gs` `2026-11-28.01` or newer deployed as a **New version**, the newest website files, an admin whose *Admin Panel* menu is not locked, and the Script Property `WEB_ADMIN` not `off`. Every change asks for **your own** password. *One of the SKUs is not in the list any more*: press *Refresh* and try again |
-| **An admin or a manager sees no SKU report on the website** | It needs `Code.gs` `2026-11-27.01` or newer deployed as a **New version**, the newest website files, a person who is an admin or has people below them, and the *My Reports* menu not locked. Sign out and in again |
+| **An admin or a manager sees no Mid day sales update on the website** | It needs `Code.gs` `2026-11-27.01` or newer deployed as a **New version**, the newest website files, a person who is an admin or has people below them, and the *My Reports* menu not locked. Sign out and in again |
 | **"That is too much data for one report"** | The period is too long for one report. Choose a shorter one (the page and the Excel file are for up to 366 days and 20,000 person-days) |
 
 ## For admins

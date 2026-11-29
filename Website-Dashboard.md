@@ -2,7 +2,7 @@
 
 Sign in to your reports **in a browser**, on a phone or a computer: **https://rafikuddin.github.io/attendance/dashboard/** (also the **Sign in** button at the top of the project website).
 
-It uses the **same Employee ID and password** as the app. For most people it is **reports only**: you can look at reports and download the Excel files. A **line manager** also gets a **Leave applications** menu to approve or reject the leave of the people below them (see *The Leave applications menu* below) and a **SKU report** to read what the team sent in the 1 PM SKU pop-up (see *The SKU report menu* below; an admin can also add and remove SKUs and choose them for team leaders under *Manage SKUs*). An **admin** (whose *Admin Panel* menu is not locked) also gets an **Admin** menu to manage the office from the browser (see *The Admin menu* below).
+It uses the **same Employee ID and password** as the app. For most people it is **reports only**: you can look at reports and download the Excel files. A **line manager** also gets a **Leave applications** menu to approve or reject the leave of the people below them (see *The Leave applications menu* below) and a **Mid day sales update** to read what the team sent in the 1 PM SKU pop-up (see *The Mid day sales update menu* below; an admin can also add and remove SKUs and choose them for team leaders under *Manage SKUs*). An **admin** (whose *Admin Panel* menu is not locked) also gets an **Admin** menu to manage the office from the browser (see *The Admin menu* below).
 
 The page has a light look: a mint-to-cream background, a dark-green menu and banner, white cards and pastel number tiles. If your phone is set to dark, the page is deep green instead. On a computer the menu is on the left; **on a phone press the ☰ button** (top left) to open it. The sun / moon button switches between light and dark, **Refresh** loads the report again, and the last round button (an arrow leaving a door) signs you out.
 
@@ -13,8 +13,8 @@ The server decides, exactly as in the app.
 | Who | Tabs | What they see |
 |---|---|---|
 | **Everyone** | **My report** | Their own days |
-| **Managers** | **My report**, **My team**, **Leave applications** (under *Team*) and **SKU report** (under *SKU*) | Their own days, everybody below them, the leave applications of everybody below them and what they sent in the SKU pop-up |
-| **Admins** | **My report**, **My team**, **Everyone**, **SKU report** with **Manage SKUs** | The whole company (the page opens on *Everyone*); the SKU report shows everybody or the admin's own team; *Manage SKUs* changes the SKUs and who gets them |
+| **Managers** | **My report**, **My team**, **Leave applications** (under *Team*) and **Mid day sales update** (under *SKU*) | Their own days, everybody below them, the leave applications of everybody below them and what they sent in the SKU pop-up |
+| **Admins** | **My report**, **My team**, **Everyone**, **Mid day sales update** with **Manage SKUs** | The whole company (the page opens on *Everyone*); the Mid day sales update shows everybody or the admin's own team; *Manage SKUs* changes the SKUs and who gets them |
 
 A person whose **My Reports** menu is locked (*Admin Panel → Users → Menu access*) gets in but sees *Reports are switched off for your account*. Locked menus apply on the website too.
 
@@ -44,9 +44,9 @@ A manager (anybody who has people below them) sees **Leave applications** under 
 
 The same rules as in the app: only somebody **above** the person can decide, never for yourself, and nobody outside your team. The decision is written to the *Leaves* sheet (**DecidedBy** and **DecidedOn**), like in the app. No password is asked, like in the app. Needs `Code.gs` `2026-11-21.01`.
 
-## The SKU report menu (admins and line managers)
+## The Mid day sales update menu (admins and line managers)
 
-An **admin**, and a **line manager** (anybody who has people below them), sees **SKU report** under **SKU** in the menu. It shows what people sent in the **1–2 PM SKU pop-up** of the app (see [[Attendance]]). If an admin locked your **My Reports** menu (*Menu access*), the item is not there.
+An **admin**, and a **line manager** (anybody who has people below them), sees **Mid day sales update** under **SKU** in the menu. It shows what people sent in the **1–2 PM SKU pop-up** of the app (see [[Attendance]]). If an admin locked your **My Reports** menu (*Menu access*), the item is not there.
 
 1. **Open it.** An admin sees **Everyone** and **My team** at the top (*Everyone* is the whole company, *My team* is the people below you); a manager sees **everybody below, at every level**, and has no choice to make. The page opens on **Today**. Under **Period** choose *This pay period*, *Last pay period* or *Choose dates…* (up to 366 days), then press **Show**.
 2. **The numbers.** *People who sent* (for one day also *of N who were due*: people who marked attendance and have a team leader with SKUs), and *Not sent yet* (one day) or *Entries* (more days). **Total of each SKU** shows one bar for each SKU with the sum of everybody and the number of people.
@@ -60,13 +60,14 @@ The report itself changes nothing: the SKUs and who gets them are set under **Ma
 
 An **admin** whose *Admin Panel* menu is not locked sees two buttons at the top of the SKU page: **Report** and **Manage SKUs**. (A line manager who is not an admin sees the report only.) **Manage SKUs** is the same as *Admin Panel → SKU* in the app.
 
+0. **Submit time.** *From* and *Until* are the hours people may send the update (whole hours, the same day; the closing hour must be later than the opening hour; until midnight is allowed). It starts at 1:00 PM to 2:00 PM. Press **Save time**: your own password is asked. Phones follow the new time within half an hour, or when the app is opened again.
 1. **Add a SKU.** Type a name (for example *Milk 500g*, 2 to 40 characters, starting with a letter or a number) and press **Add SKU**. A name that is already in the list is refused.
 2. **Remove a SKU.** Press **Remove** next to it. The page asks *Remove …?* first and says how many team leaders have it. It is taken away from every team leader; what people already sent stays in the reports with its name.
 3. **Choose the SKUs of a team leader.** Under **Team leaders** press a name (everybody who has people below them, with the SKUs they have now). A window shows a **tick for every SKU**: tick as many as needed (up to 30; **Tick all** and **Clear all** help) and press **Save SKUs**. Everybody below that team leader then gets exactly those SKUs in the 1–2 PM pop-up. With no tick, nobody below is asked.
 4. **Your password.** Every change asks for **your own password** in a small window (the same as the Admin menu). A correct password also lets the next changes through for 15 minutes without asking again; it is kept in the page's memory only. Every change is written to the **WebAdminLog** sheet.
 5. **If it stops.** If an admin locked your *Admin Panel* menu, or the Script Property `WEB_ADMIN` is `off`, the page opens again as the plain report and says why. *See what people sent* stays in the app; the **Report** shows the same.
 
-Needs `Code.gs` `2026-11-28.01` and the newest website files (no new app, no new `worker.js`).
+Needs `Code.gs` `2026-11-29.01` and the newest website files (no new `worker.js`; the phones need the new app build to follow a changed submit time).
 
 ## The Admin menu (admins only)
 
@@ -88,7 +89,7 @@ An admin sees an **Admin** group under the report tabs. Nobody else does: the se
 
 ## What it cannot do
 
-Check in, ask for leave, change a profile or a password, or anything else in the app. The server refuses every request from the website that is not a report, the leave applications of a line manager's own team, the SKU report of the people below an admin or a manager, or, for an admin, one of the Admin menu actions above or the *Manage SKUs* actions (add, remove, choose SKUs). A person who must **choose a new password** (a new account, or a weak password) has to open the **app first**; the website will not sign them in until they have done that.
+Check in, ask for leave, change a profile or a password, or anything else in the app. The server refuses every request from the website that is not a report, the leave applications of a line manager's own team, the Mid day sales update of the people below an admin or a manager, or, for an admin, one of the Admin menu actions above or the *Manage SKUs* actions (add, remove, choose SKUs). A person who must **choose a new password** (a new account, or a weak password) has to open the **app first**; the website will not sign them in until they have done that.
 
 ## How long you stay signed in
 
@@ -100,7 +101,7 @@ Check in, ask for leave, change a profile or a password, or anything else in the
 
 ## For the admin: switching it on (one time)
 
-1. **Code.gs** (`2026-11-28.01` or newer for Manage SKUs; `2026-11-27.01` or newer for the SKU report; `2026-11-21.01` for the Leave applications menu; `2026-11-19.02` or newer when an admin's *Attendance off* must also close *My report* on the site; `2026-11-19.01` for *where and when* on a pressed day; `2026-11-18.01` for the Admin menu; `2026-11-17.01` is enough for reports only): paste it into Apps Script, then **Deploy → Manage deployments → ✏️ → Version: New version → Deploy**.
+1. **Code.gs** (`2026-11-29.01` or newer for the Submit time and the name *Mid day sales update*; `2026-11-28.01` or newer for Manage SKUs; `2026-11-27.01` or newer for the Mid day sales update; `2026-11-21.01` for the Leave applications menu; `2026-11-19.02` or newer when an admin's *Attendance off* must also close *My report* on the site; `2026-11-19.01` for *where and when* on a pressed day; `2026-11-18.01` for the Admin menu; `2026-11-17.01` is enough for reports only): paste it into Apps Script, then **Deploy → Manage deployments → ✏️ → Version: New version → Deploy**.
 2. **worker.js**: paste it into the Cloudflare Worker (**Edit code → Deploy**). Keep the two secrets (`APPS_SCRIPT_URL`, `APP_KEY`). The new `worker.js` lets browsers on the project website (`https://rafikuddin.github.io`) talk to the Worker, and refuses browsers on any other website. The phone app is not affected. See [[Cloudflare Front Door]].
 3. **Website files**: upload the new `update.zip` (it contains `docs/dashboard/` and the new `docs/index.html`), wait for **Build APK**, and let **pages build and deployment** publish the site.
 

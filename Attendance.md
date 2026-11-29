@@ -46,9 +46,9 @@ Ask an admin to open **manual entry** for that date — see [[Admin Guide]]. You
 
 Related: [[Leave]] · [[Night Hold]] · [[Troubleshooting]]
 
-## 📦 SKU values (1–2 PM)
-On a working day, between **1:00 PM and 2:00 PM**, after you have **marked attendance**, a pop-up asks for the **value of every SKU** your team leader has (the admin chooses them in *Admin Panel → SKU*). Type a number for each box (**0** if none) and tap **Submit**.
-- **It is required.** There is no Cancel and Back does nothing. It goes away by itself at **2:00 PM** (it shows the time left). It comes back on Home / Attendance until you have sent it.
+## 📦 SKU values (the mid day sales update)
+On a working day, in the **submit time** (**1:00 PM to 2:00 PM** until your admin sets another one), after you have **marked attendance**, a pop-up asks for the **value of every SKU** your team leader has (the admin chooses them in *Admin Panel → SKU*). Type a number for each box (**0** if none) and tap **Submit**.
+- **It is required.** There is no Cancel and Back does nothing. It goes away by itself when the submit time is over (it shows the time left). It comes back on Home / Attendance until you have sent it.
 - **Your location is saved with it.** The phone finds your live GPS position when you tap Submit. **Without a location nothing is sent**: you see *Turn on GPS* with a **GPS settings** button; turn Location on and tap **Retry**. A fake / mock GPS is refused.
 - **Once a day.** After it is sent the pop-up does not come again that day. Friday, holidays, and days without attendance have no pop-up.
 - If your team leader has no SKUs the pop-up never shows for you.
