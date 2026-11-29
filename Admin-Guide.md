@@ -50,7 +50,7 @@ Controls the **1–2 PM pop-up** (see [[Attendance]]). Three things on this tab:
 2. **TEAM LEADERS**: every person who has people below them is listed with the SKUs they have now. **Tap one**, tick the SKUs (any number) and *Save*. Everybody below that team leader gets exactly those SKUs in the pop-up; if you tick none, that team gets no pop-up. A person gets the SKUs of the **nearest** team leader above them who has any, so a team leader's own manager can also have SKUs and the people without a SKU team leader in between use his.
 3. **👁 See what people sent**: for today (or *Other day*) each person's time, the value of every SKU and the place (address and coordinates) it was sent from. The same data is in the **SkuEntries** sheet, one row for each SKU of each person each day, so you can sum it with a pivot table.
 
-Only admins can change this, and only in the app (the website's Admin menu does not have it). To **read** what people sent, open the website's **SKU report** (everybody or your own team, with an **Excel** button; see [[Website Dashboard]]). New team leaders and new SKUs work at once; phones need nothing but the new app version.
+Only admins can change this: in the app, or in a browser on the website's **SKU** page under **Manage SKUs** (the same three things; every change there asks for your own password and is written to the **WebAdminLog** sheet; see [[Website Dashboard]]). To **read** what people sent, open the website's **SKU report** (everybody or your own team, with an **Excel** button; see [[Website Dashboard]]). New team leaders and new SKUs work at once; phones need nothing but the new app version.
 
 ## 📝 Entry
 
@@ -145,7 +145,7 @@ Publish a new app version for everyone. Details on [[Updating the App]].
 
 ## 🌐 Admin Panel in a browser
 
-Admins can also do the everyday office work from a computer or phone browser: sign in at **https://rafikuddin.github.io/attendance/dashboard/** and open the **Admin** group in the side menu. It has **Users** (add, active / inactive, password reset, face reset, menu access and extra rights), **Sign-up requests**, **Holidays**, **Notices** (no SMS) and **Settings** (night hours, live check, meter check, leave days). Every change asks for **your own password** again and is written to the **WebAdminLog** sheet. App updates, downloads, targets, orders, SMS, e-mail, surveys and profile edits stay in the app. To switch just this part off, set the Script Property `WEB_ADMIN` = `off`. Details: [[Website Dashboard]].
+Admins can also do the everyday office work from a computer or phone browser: sign in at **https://rafikuddin.github.io/attendance/dashboard/** and open the **Admin** group in the side menu. It has **Users** (add, active / inactive, password reset, face reset, menu access and extra rights), **Sign-up requests**, **Holidays**, **Notices** (no SMS) and **Settings** (night hours, live check, meter check, leave days). The **SKU** page has **Manage SKUs** (add or remove a SKU, tick the SKUs of each team leader). Every change asks for **your own password** again and is written to the **WebAdminLog** sheet. App updates, downloads, targets, orders, SMS, e-mail, surveys and profile edits stay in the app. To switch just this part off, set the Script Property `WEB_ADMIN` = `off`. Details: [[Website Dashboard]].
 
 ## Admin checklist
 

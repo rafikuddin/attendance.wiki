@@ -45,6 +45,7 @@ Find your problem in the table. Still stuck? Ask your admin.
 | **"Turn on GPS" and it will not send** | The values are never sent without your live location. Turn Location on (the **GPS settings** button opens it), allow Location for the app, move near a window and tap **Retry**. Turn off any fake-GPS app |
 | **"Allow Location for this app"** | Tap Submit, answer *Allow*, then tap Submit again. If you chose *Don't ask again*, allow Location in Android **Settings → Apps → SAM BOND → Permissions** |
 | **"The SKU time is over"** | The window closed at 2:00 PM. Nothing was saved. Tell your admin if it happens every day (the phone's slow GPS or network) |
+| **An admin sees no Manage SKUs on the website** | It needs `Code.gs` `2026-11-28.01` or newer deployed as a **New version**, the newest website files, an admin whose *Admin Panel* menu is not locked, and the Script Property `WEB_ADMIN` not `off`. Every change asks for **your own** password. *One of the SKUs is not in the list any more*: press *Refresh* and try again |
 | **An admin or a manager sees no SKU report on the website** | It needs `Code.gs` `2026-11-27.01` or newer deployed as a **New version**, the newest website files, a person who is an admin or has people below them, and the *My Reports* menu not locked. Sign out and in again |
 | **"That is too much data for one report"** | The period is too long for one report. Choose a shorter one (the page and the Excel file are for up to 366 days and 20,000 person-days) |
 
