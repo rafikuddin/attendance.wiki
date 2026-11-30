@@ -60,14 +60,14 @@ The report itself changes nothing: the SKUs and who gets them are set under **Ma
 
 An **admin** whose *Admin Panel* menu is not locked sees two buttons at the top of the SKU page: **Report** and **Manage SKUs**. (A line manager who is not an admin sees the report only.) **Manage SKUs** is the same as *Admin Panel → SKU* in the app.
 
-0. **Submit time.** *From* and *Until* are the hours people may send the update (whole hours, the same day; the closing hour must be later than the opening hour; until midnight is allowed). It starts at 1:00 PM to 2:00 PM. Press **Save time**: your own password is asked. Phones follow the new time within half an hour, or when the app is opened again.
+0. **Submit time.** *From* and *Until* are the hours people may send the update (whole hours, the same day; the closing hour must be later than the opening hour; until midnight is allowed). It starts at 1:00 PM to 2:00 PM. Press **Save time**: your own password is asked. Phones know the new time the next time Home or Attendance opens.
 1. **Add a SKU.** Type a name (for example *Milk 500g*, 2 to 40 characters, starting with a letter or a number) and press **Add SKU**. A name that is already in the list is refused.
 2. **Remove a SKU.** Press **Remove** next to it. The page asks *Remove …?* first and says how many team leaders have it. It is taken away from every team leader; what people already sent stays in the reports with its name.
 3. **Choose the SKUs of a team leader.** Under **Team leaders** press a name (everybody who has people below them, with the SKUs they have now). A window shows a **tick for every SKU**: tick as many as needed (up to 30; **Tick all** and **Clear all** help) and press **Save SKUs**. Everybody below that team leader then gets exactly those SKUs in the 1–2 PM pop-up. With no tick, nobody below is asked.
 4. **Your password.** Every change asks for **your own password** in a small window (the same as the Admin menu). A correct password also lets the next changes through for 15 minutes without asking again; it is kept in the page's memory only. Every change is written to the **WebAdminLog** sheet.
 5. **If it stops.** If an admin locked your *Admin Panel* menu, or the Script Property `WEB_ADMIN` is `off`, the page opens again as the plain report and says why. *See what people sent* stays in the app; the **Report** shows the same.
 
-Needs `Code.gs` `2026-11-29.01` and the newest website files (no new `worker.js`; the phones need the new app build to follow a changed submit time).
+Needs `Code.gs` `2026-11-30.01` and the newest website files (no new `worker.js`; the phones need the new app build to follow a changed submit time).
 
 ## The Admin menu (admins only)
 
@@ -101,7 +101,7 @@ Check in, ask for leave, change a profile or a password, or anything else in the
 
 ## For the admin: switching it on (one time)
 
-1. **Code.gs** (`2026-11-29.01` or newer for the Submit time and the name *Mid day sales update*; `2026-11-28.01` or newer for Manage SKUs; `2026-11-27.01` or newer for the Mid day sales update; `2026-11-21.01` for the Leave applications menu; `2026-11-19.02` or newer when an admin's *Attendance off* must also close *My report* on the site; `2026-11-19.01` for *where and when* on a pressed day; `2026-11-18.01` for the Admin menu; `2026-11-17.01` is enough for reports only): paste it into Apps Script, then **Deploy → Manage deployments → ✏️ → Version: New version → Deploy**.
+1. **Code.gs** (`2026-11-30.01` or newer so the phones know a changed submit time at once; `2026-11-29.01` or newer for the Submit time and the name *Mid day sales update*; `2026-11-28.01` or newer for Manage SKUs; `2026-11-27.01` or newer for the Mid day sales update; `2026-11-21.01` for the Leave applications menu; `2026-11-19.02` or newer when an admin's *Attendance off* must also close *My report* on the site; `2026-11-19.01` for *where and when* on a pressed day; `2026-11-18.01` for the Admin menu; `2026-11-17.01` is enough for reports only): paste it into Apps Script, then **Deploy → Manage deployments → ✏️ → Version: New version → Deploy**.
 2. **worker.js**: paste it into the Cloudflare Worker (**Edit code → Deploy**). Keep the two secrets (`APPS_SCRIPT_URL`, `APP_KEY`). The new `worker.js` lets browsers on the project website (`https://rafikuddin.github.io`) talk to the Worker, and refuses browsers on any other website. The phone app is not affected. See [[Cloudflare Front Door]].
 3. **Website files**: upload the new `update.zip` (it contains `docs/dashboard/` and the new `docs/index.html`), wait for **Build APK**, and let **pages build and deployment** publish the site.
 

@@ -41,7 +41,7 @@ Find your problem in the table. Still stuck? Ask your admin.
 
 | Problem | Fix |
 |---|---|
-| **The pop-up does not show** | It shows only on a working day, in the submit time (1:00 to 2:00 PM unless your admin changed it: *Admin Panel → SKU → Submit time*), after your attendance, when your team leader has SKUs and you have not sent them yet. Check with your admin (*Admin Panel → SKU*) and open Home once. The phone needs the newest app version and the admin needs the newest `Code.gs` deployed as **New version** |
+| **The pop-up does not show** | It shows only on a working day, in the submit time (1:00 to 2:00 PM unless your admin changed it: *Admin Panel → SKU → Submit time*), after your attendance, when your team leader has SKUs and you have not sent them yet. It comes back every time Home or Attendance opens in the submit time, until you send the update. If your admin has just changed the time, open Home again. Check with your admin (*Admin Panel → SKU*). The phone needs the newest app version and the admin needs `Code.gs` `2026-11-30.01` or newer deployed as **New version** (older versions make the phone wait for a changed time up to ten minutes) |
 | **"Turn on GPS" and it will not send** | The values are never sent without your live location. Turn Location on (the **GPS settings** button opens it), allow Location for the app, move near a window and tap **Retry**. Turn off any fake-GPS app |
 | **"Allow Location for this app"** | Tap Submit, answer *Allow*, then tap Submit again. If you chose *Don't ask again*, allow Location in Android **Settings → Apps → SAM BOND → Permissions** |
 | **"The SKU time is over"** | The submit time was over. Nothing was saved. Tell your admin if it happens every day (the phone's slow GPS or network) |
