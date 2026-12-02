@@ -13,8 +13,8 @@ The server decides, exactly as in the app.
 | Who | Tabs | What they see |
 |---|---|---|
 | **Everyone** | **My report** | Their own days |
-| **Managers** | **My report**, **My team**, **Leave applications** (under *Team*) and **Mid day sales update** (under *SKU*) | Their own days, everybody below them, the leave applications of everybody below them and what they sent in the SKU pop-up |
-| **Admins** | **My report**, **My team**, **Everyone**, **Mid day sales update** with **Manage SKUs** | The whole company (the page opens on *Everyone*); the Mid day sales update shows everybody or the admin's own team; *Manage SKUs* changes the SKUs and who gets them |
+| **Managers** | **My report**, **My team**, **Leave applications** (under *Team*), **Mid day sales update** (under *SKU*) and **Shared locations** (under *Location*) | Their own days, everybody below them, the leave applications of everybody below them, what they sent in the SKU pop-up and where the people who share a location were |
+| **Admins** | **My report**, **My team**, **Everyone**, **Mid day sales update** with **Manage SKUs**, **Shared locations** | The whole company (the page opens on *Everyone*); the Mid day sales update shows everybody or the admin's own team; *Manage SKUs* changes the SKUs and who gets them |
 
 A person whose **My Reports** menu is locked (*Admin Panel → Users → Menu access*) gets in but sees *Reports are switched off for your account*. Locked menus apply on the website too.
 
@@ -43,6 +43,18 @@ A manager (anybody who has people below them) sees **Leave applications** under 
 4. **Review.** Press **Review** (or the name) to open a window with everything: leave type, dates, when it was applied, the full reason, the balance (*Used*, *Pending*, *Left*, *Yearly days*), who else is off on those days, and for a decided one *Approved by … · date*. **Previous** and **Next** go through the list you were looking at, so you can review them one after the other. **Show the picture** brings the picture of the leave application (only when you press it; press the picture to zoom). The picture is not saved on your device and is forgotten when the window closes. Pending ones have **Approve** and **Reject** at the bottom of the window too.
 
 The same rules as in the app: only somebody **above** the person can decide, never for yourself, and nobody outside your team. The decision is written to the *Leaves* sheet (**DecidedBy** and **DecidedOn**), like in the app. No password is asked, like in the app. Needs `Code.gs` `2026-11-21.01`.
+
+## The Shared locations menu (admins and line managers)
+
+An **admin**, and a **line manager** (anybody who has people below them), sees **Shared locations** under **Location** in the menu, as long as *My Reports* is not locked (a manager also needs *Team* open). It shows what the phones of the people with the extra right **Share location** (*Track movement* in the app: *Admin Panel → Users → Menu access → Extra rights*) sent after attendance.
+
+- **Who:** an admin chooses **Everyone** or **My team**; a manager sees **everybody below, at every level**.
+- **Which day:** it opens on **Today**. The **‹ ›** buttons move one day, **Today** comes back, and the date box takes any day (points are kept 90 days).
+- **The list:** how many people **shared a location** and the number of points; then a line for each person who has the right or has points that day: the number of **points**, the **last time**, and a **Last place** link that opens the last point in Google Maps. A person with nothing says **No attendance yet** (attendance not marked) or **No point yet** (attendance marked, the phone has not sent one). Filters: **Everyone / Shared / Nothing yet**; the search box finds a name, an ID or a team leader.
+- **The whole day of one person:** press the name. The window shows the attendance time, the points, the **km**, the first and last point, **every point in time order** (time, how close the phone said it was, the metres from the point before) with its own **Map** link, one **Whole route in Google Maps** link and a small **sketch** of the route.
+- **About the route link and the sketch:** a map link takes only about 11 places, so the route link uses the first point, the last point and up to 9 spread in between. The sketch joins the points in time order (green first, red last); it shows the shape of the day, **not the roads**, and the page loads no map pictures. The links open the real map.
+- **Today:** phones send a point about every 10 minutes after attendance until 6 PM (a driver until the Day End), so press **Refresh** for newer points.
+- **It is read only.** The website can show points but never send or change them. A manager is refused *Everyone*, and nobody sees a person outside their own tree. It needs `Code.gs` `2026-12-01.01` deployed as a **New version** and the new website files (no `worker.js` change).
 
 ## The Mid day sales update menu (admins and line managers)
 
@@ -89,7 +101,7 @@ An admin sees an **Admin** group under the report tabs. Nobody else does: the se
 
 ## What it cannot do
 
-Check in, ask for leave, change a profile or a password, or anything else in the app. The server refuses every request from the website that is not a report, the leave applications of a line manager's own team, the Mid day sales update of the people below an admin or a manager, or, for an admin, one of the Admin menu actions above or the *Manage SKUs* actions (add, remove, choose SKUs). A person who must **choose a new password** (a new account, or a weak password) has to open the **app first**; the website will not sign them in until they have done that.
+Check in, ask for leave, change a profile or a password, or anything else in the app. The server refuses every request from the website that is not a report, the leave applications of a line manager's own team, the Mid day sales update of the people below an admin or a manager, the shared locations of the people below an admin or a manager (read only), or, for an admin, one of the Admin menu actions above or the *Manage SKUs* actions (add, remove, choose SKUs). A person who must **choose a new password** (a new account, or a weak password) has to open the **app first**; the website will not sign them in until they have done that.
 
 ## How long you stay signed in
 
@@ -135,6 +147,8 @@ In Apps Script: **Project Settings → Script Properties → Add** `WEB_LOGIN` =
 | **Too many wrong passwords** | Wait the minutes it says. An admin can lift it with *Reset password*. |
 | **Your sign-in has ended** | Normal after 6 hours, a password change or an admin change. Sign in again. |
 | **Reports are switched off for your account** | An admin locked *My Reports* for you. |
+| **No Shared locations menu** | Only an admin, or a manager whose *Team* and *My Reports* menus are not locked, sees it, with `Code.gs` `2026-12-01.01` or newer deployed as a **New version** and the new website files uploaded. Sign out and in again after fixing it. |
+| **A person is listed with *No attendance yet* / *No point yet*** | The person has the **Share location** right but marked no attendance that day, or the phone has not sent a point yet (the app must be updated, Location on, battery use *Unrestricted*; see [[Troubleshooting]]). |
 | **No Admin menu** | Only an admin whose *Admin Panel* menu is not locked sees it, with `Code.gs` `2026-11-18.01` or newer deployed as a **New version**. Sign out and in again after fixing it. |
 | **The Admin Panel on the website is switched off** | An admin set `WEB_ADMIN` = `off`. Delete it to bring the menu back, or use the app. |
 | **Your own password is wrong** | The password window wants **your own** password. Five wrong tries pause the account for 15 minutes. |
